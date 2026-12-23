@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ascendance-of-a-bookworm-return-date",
+  "version": "0.1.0",
+  "description": "Calculate a fictional library due date from the selected checkout date and loan length.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "return-date.css",
+    "return-date.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui.git",
+    "directory": "return-date"
+  }
+}
