@@ -1,0 +1,52 @@
+{
+  "name": "@brajesh31-dev/ascendance-of-a-bookworm-fan-ui",
+  "version": "0.1.0",
+  "description": "25 original functional illuminated bookbindery and library controls inspired by Ascendance of a Bookworm.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "art",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE",
+    "illustrated-imposition",
+    "signature-fold-count",
+    "shelf-space",
+    "folio-tabs",
+    "paper-dimensions",
+    "bookplate-design",
+    "illuminated-palette",
+    "circulation-desk",
+    "return-date",
+    "reservation-queue",
+    "catalog-search",
+    "reading-timer",
+    "reading-checklist",
+    "shop-stock",
+    "print-sheet-count",
+    "fictional-token-price",
+    "book-box-packing",
+    "spine-labels",
+    "typesetter-proof",
+    "stained-glass-tiles",
+    "genre-sorting",
+    "bookmark-notes",
+    "chapter-progress",
+    "reading-overlap",
+    "reading-room-seats"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui.git"
+  },
+  "keywords": [
+    "anime",
+    "fan-ui",
+    "bookbinding",
+    "library",
+    "reading",
+    "accessibility"
+  ]
+}
