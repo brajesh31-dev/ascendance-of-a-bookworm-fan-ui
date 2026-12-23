@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ascendance-of-a-bookworm-circulation-desk",
+  "version": "0.1.0",
+  "description": "Check sample library books out and return them locally with a clear inventory count.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "circulation-desk.css",
+    "circulation-desk.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui.git",
+    "directory": "circulation-desk"
+  }
+}
