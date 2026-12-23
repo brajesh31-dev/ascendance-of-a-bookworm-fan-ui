@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ascendance-of-a-bookworm-fictional-token-price",
+  "version": "0.1.0",
+  "description": "Calculate a sample order total in fictional copper tokens with a fixed discount.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "fictional-token-price.css",
+    "fictional-token-price.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui.git",
+    "directory": "fictional-token-price"
+  }
+}
