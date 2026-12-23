@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ascendance-of-a-bookworm-genre-sorting",
+  "version": "0.1.0",
+  "description": "Place each sample book into a genre shelf and check classifications.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "genre-sorting.css",
+    "genre-sorting.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui.git",
+    "directory": "genre-sorting"
+  }
+}
