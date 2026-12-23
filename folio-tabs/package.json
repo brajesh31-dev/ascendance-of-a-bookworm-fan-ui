@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ascendance-of-a-bookworm-folio-tabs",
+  "version": "0.1.0",
+  "description": "Select and pin a folio section; clear pinned tabs independently while retaining selected page.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "folio-tabs.css",
+    "folio-tabs.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui.git",
+    "directory": "folio-tabs"
+  }
+}
