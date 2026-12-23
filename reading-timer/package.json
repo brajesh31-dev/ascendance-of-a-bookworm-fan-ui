@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ascendance-of-a-bookworm-reading-timer",
+  "version": "0.1.0",
+  "description": "Start, pause and reset a local reading countdown. No sound or notification is sent.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "reading-timer.css",
+    "reading-timer.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui.git",
+    "directory": "reading-timer"
+  }
+}
