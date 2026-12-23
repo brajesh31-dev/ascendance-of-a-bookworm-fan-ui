@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ascendance-of-a-bookworm-bookplate-design",
+  "version": "0.1.0",
+  "description": "Create an original bookplate with a label, decorative motif and border style.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "bookplate-design.css",
+    "bookplate-design.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui.git",
+    "directory": "bookplate-design"
+  }
+}
