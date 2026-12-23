@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ascendance-of-a-bookworm-stained-glass-tiles",
+  "version": "0.1.0",
+  "description": "Create a symmetrical decorative stained-glass pattern by cycling colors in paired mirror tiles.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "stained-glass-tiles.css",
+    "stained-glass-tiles.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui.git",
+    "directory": "stained-glass-tiles"
+  }
+}
