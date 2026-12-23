@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ascendance-of-a-bookworm-illuminated-palette",
+  "version": "0.1.0",
+  "description": "Build an original ornamental color strip with three adjustable inks and export palette values.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "illuminated-palette.css",
+    "illuminated-palette.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui.git",
+    "directory": "illuminated-palette"
+  }
+}
