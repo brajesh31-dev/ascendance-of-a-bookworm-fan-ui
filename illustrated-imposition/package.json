@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ascendance-of-a-bookworm-illustrated-imposition",
+  "version": "0.1.0",
+  "description": "Arrange four original illustrated folio pages and see both sides of a folded four-page booklet. Validate the page order and undo edits.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "illustrated-imposition.css",
+    "illustrated-imposition.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui.git",
+    "directory": "illustrated-imposition"
+  }
+}
