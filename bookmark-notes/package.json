@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ascendance-of-a-bookworm-bookmark-notes",
+  "version": "0.1.0",
+  "description": "Attach a local reflection to a page number, edit it by saving again and export JSON.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "bookmark-notes.css",
+    "bookmark-notes.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui.git",
+    "directory": "bookmark-notes"
+  }
+}
