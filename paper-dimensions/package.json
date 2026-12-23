@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ascendance-of-a-bookworm-paper-dimensions",
+  "version": "0.1.0",
+  "description": "Preview an abstract page shape with adjustable width and height and calculated area.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "paper-dimensions.css",
+    "paper-dimensions.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui.git",
+    "directory": "paper-dimensions"
+  }
+}
