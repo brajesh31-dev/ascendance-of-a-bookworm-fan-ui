@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ascendance-of-a-bookworm-print-sheet-count",
+  "version": "0.1.0",
+  "description": "Estimate sample paper sheet count for an edition from page quantity and pages per sheet.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "print-sheet-count.css",
+    "print-sheet-count.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui.git",
+    "directory": "print-sheet-count"
+  }
+}
