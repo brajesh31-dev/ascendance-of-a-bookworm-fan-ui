@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ascendance-of-a-bookworm-shop-stock",
+  "version": "0.1.0",
+  "description": "Calculate fictional book stock after restocking and sample sales.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "shop-stock.css",
+    "shop-stock.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui.git",
+    "directory": "shop-stock"
+  }
+}
