@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ascendance-of-a-bookworm-reading-room-seats",
+  "version": "0.1.0",
+  "description": "Reserve sample library event seats on a simple room map with reserved positions disabled.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "reading-room-seats.css",
+    "reading-room-seats.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui.git",
+    "directory": "reading-room-seats"
+  }
+}
