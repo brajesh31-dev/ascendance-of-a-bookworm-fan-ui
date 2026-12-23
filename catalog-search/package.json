@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ascendance-of-a-bookworm-catalog-search",
+  "version": "0.1.0",
+  "description": "Filter original fictional book titles by genre and search text.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "catalog-search.css",
+    "catalog-search.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui.git",
+    "directory": "catalog-search"
+  }
+}
