@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ascendance-of-a-bookworm-book-box-packing",
+  "version": "0.1.0",
+  "description": "Preview number of sample book boxes and books in the final box.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "book-box-packing.css",
+    "book-box-packing.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui.git",
+    "directory": "book-box-packing"
+  }
+}
