@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ascendance-of-a-bookworm-reading-checklist",
+  "version": "0.1.0",
+  "description": "Track completion of sample reading tasks with a progress indicator.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "reading-checklist.css",
+    "reading-checklist.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui.git",
+    "directory": "reading-checklist"
+  }
+}
