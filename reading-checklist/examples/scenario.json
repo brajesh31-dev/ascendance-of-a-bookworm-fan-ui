@@ -1,0 +1,15 @@
+{
+  "component": "reading-checklist",
+  "title": "Reading Checklist",
+  "description": "Check the first reading task.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#tasks input:nth-of-type(1)"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1/4 DONE"
+  }
+}
