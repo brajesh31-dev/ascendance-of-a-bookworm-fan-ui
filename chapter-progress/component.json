@@ -1,0 +1,18 @@
+{
+  "slug": "chapter-progress",
+  "title": "Chapter Progress",
+  "category": "Archive",
+  "description": "Mark completed chapter count and see verified percentage and remaining chapters.",
+  "package": "@brajesh31-dev/ascendance-of-a-bookworm-chapter-progress",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "chapter-progress.css",
+  "script": "chapter-progress.js",
+  "art": "assets/chapter-progress.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
