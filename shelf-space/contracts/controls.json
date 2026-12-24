@@ -1,0 +1,33 @@
+{
+  "component": "shelf-space",
+  "controls": [
+    {
+      "id": "width",
+      "tag": "input",
+      "type": "number",
+      "label": "Shelf width (sample cm)",
+      "value": "80",
+      "checked": null,
+      "disabled": false,
+      "min": "10",
+      "max": "200",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "usedwidth",
+      "tag": "input",
+      "type": "number",
+      "label": "Occupied width",
+      "value": "48",
+      "checked": null,
+      "disabled": false,
+      "min": "0",
+      "max": "200",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
