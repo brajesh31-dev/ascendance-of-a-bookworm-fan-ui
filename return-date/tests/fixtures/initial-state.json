@@ -1,0 +1,11 @@
+{
+  "summary": "7 DAY LOAN",
+  "status": "",
+  "controls": {
+    "days": {
+      "value": "7",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
