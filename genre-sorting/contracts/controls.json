@@ -1,0 +1,83 @@
+{
+  "component": "genre-sorting",
+  "controls": [
+    {
+      "id": "book",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Book",
+      "value": "Garden Folio",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Garden Folio",
+          "label": "Garden Folio"
+        },
+        {
+          "value": "Paper Tales",
+          "label": "Paper Tales"
+        },
+        {
+          "value": "Cloud Diary",
+          "label": "Cloud Diary"
+        }
+      ]
+    },
+    {
+      "id": "shelf",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Shelf",
+      "value": "Nature",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Nature",
+          "label": "Nature"
+        },
+        {
+          "value": "Tales",
+          "label": "Tales"
+        }
+      ]
+    },
+    {
+      "id": "place",
+      "tag": "button",
+      "type": "submit",
+      "label": "Place book",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "check",
+      "tag": "button",
+      "type": "submit",
+      "label": "Check shelves",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
