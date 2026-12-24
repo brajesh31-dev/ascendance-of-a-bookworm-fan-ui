@@ -1,0 +1,16 @@
+{
+  "component": "illuminated-palette",
+  "title": "Illuminated Palette",
+  "description": "Match rose to sapphire; count the two remaining distinct inks.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#rose",
+      "value": "#263d61"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "2 DISTINCT INKS"
+  }
+}
