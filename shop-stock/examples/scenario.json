@@ -1,0 +1,16 @@
+{
+  "component": "shop-stock",
+  "title": "Shop Stock",
+  "description": "Increase sample sales to twenty.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#sold",
+      "value": "20"
+    }
+  ],
+  "expected": {
+    "selector": "#result",
+    "text": "22 books"
+  }
+}
