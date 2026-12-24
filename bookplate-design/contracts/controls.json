@@ -1,0 +1,73 @@
+{
+  "component": "bookplate-design",
+  "controls": [
+    {
+      "id": "label",
+      "tag": "input",
+      "type": "text",
+      "label": "Owner label",
+      "value": "Library of Myne",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "mark",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Motif",
+      "value": "✦",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "✦",
+          "label": "✦"
+        },
+        {
+          "value": "❧",
+          "label": "❧"
+        },
+        {
+          "value": "◇",
+          "label": "◇"
+        }
+      ]
+    },
+    {
+      "id": "border",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Border",
+      "value": "double",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "double",
+          "label": "double"
+        },
+        {
+          "value": "solid",
+          "label": "solid"
+        },
+        {
+          "value": "dashed",
+          "label": "dashed"
+        }
+      ]
+    }
+  ]
+}
