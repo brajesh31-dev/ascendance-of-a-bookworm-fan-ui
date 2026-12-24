@@ -1,0 +1,25 @@
+{
+  "component": "paper-dimensions",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "role": null
+    },
+    {
+      "id": "paper",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "area",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "role": "status"
+    }
+  ]
+}
