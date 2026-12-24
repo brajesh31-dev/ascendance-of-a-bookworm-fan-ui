@@ -1,0 +1,19 @@
+{
+  "component": "reading-checklist",
+  "controls": [
+    {
+      "id": "clear",
+      "tag": "button",
+      "type": "submit",
+      "label": "Clear tasks",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
