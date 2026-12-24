@@ -1,0 +1,21 @@
+{
+  "component": "spine-labels",
+  "title": "Spine Labels",
+  "description": "Update the book spine title and shelf code.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#title",
+      "value": "Cloud"
+    },
+    {
+      "kind": "value",
+      "selector": "#code",
+      "value": "B-4"
+    }
+  ],
+  "expected": {
+    "selector": "#shelf-out",
+    "text": "B-4"
+  }
+}
