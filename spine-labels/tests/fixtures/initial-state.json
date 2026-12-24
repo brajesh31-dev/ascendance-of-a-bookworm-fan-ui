@@ -1,0 +1,21 @@
+{
+  "summary": "LIVE SPINE",
+  "status": "",
+  "controls": {
+    "title": {
+      "value": "Garden Folio",
+      "checked": null,
+      "disabled": false
+    },
+    "code": {
+      "value": "A-12",
+      "checked": null,
+      "disabled": false
+    },
+    "color": {
+      "value": "#263d61",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
