@@ -1,0 +1,16 @@
+{
+  "component": "chapter-progress",
+  "title": "Chapter Progress",
+  "description": "Complete half the twenty chapters.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#done",
+      "value": "10"
+    }
+  ],
+  "expected": {
+    "selector": "#remaining",
+    "text": "10 remaining"
+  }
+}
