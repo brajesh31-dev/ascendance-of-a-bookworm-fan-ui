@@ -1,0 +1,18 @@
+{
+  "slug": "reading-overlap",
+  "title": "Reading Overlap",
+  "category": "Archive",
+  "description": "Compare two sample readers’ selected genres and show their common preferences only.",
+  "package": "@brajesh31-dev/ascendance-of-a-bookworm-reading-overlap",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "reading-overlap.css",
+  "script": "reading-overlap.js",
+  "art": "assets/reading-overlap.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
