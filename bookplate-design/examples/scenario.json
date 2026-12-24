@@ -1,0 +1,21 @@
+{
+  "component": "bookplate-design",
+  "title": "Bookplate Design",
+  "description": "Edit sample plate label and choose dashed border.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#label",
+      "value": "Study shelf"
+    },
+    {
+      "kind": "value",
+      "selector": "#border",
+      "value": "dashed"
+    }
+  ],
+  "expected": {
+    "selector": "#name",
+    "text": "Study shelf"
+  }
+}
