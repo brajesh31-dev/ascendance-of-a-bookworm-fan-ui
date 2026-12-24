@@ -1,0 +1,21 @@
+{
+  "summary": "2 WAITING",
+  "status": "",
+  "controls": {
+    "alias": {
+      "value": "Reader C",
+      "checked": null,
+      "disabled": false
+    },
+    "join": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "serve": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
