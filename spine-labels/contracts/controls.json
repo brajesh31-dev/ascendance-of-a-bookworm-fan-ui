@@ -1,0 +1,56 @@
+{
+  "component": "spine-labels",
+  "controls": [
+    {
+      "id": "title",
+      "tag": "input",
+      "type": "text",
+      "label": "Title",
+      "value": "Garden Folio",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "code",
+      "tag": "input",
+      "type": "text",
+      "label": "Shelf code",
+      "value": "A-12",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "color",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Color",
+      "value": "#263d61",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "#263d61",
+          "label": "Sapphire"
+        },
+        {
+          "value": "#92566b",
+          "label": "Rose"
+        }
+      ]
+    }
+  ]
+}
