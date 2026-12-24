@@ -1,0 +1,18 @@
+{
+  "slug": "catalog-search",
+  "title": "Catalog Search",
+  "category": "Reading",
+  "description": "Filter original fictional book titles by genre and search text.",
+  "package": "@brajesh31-dev/ascendance-of-a-bookworm-catalog-search",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "catalog-search.css",
+  "script": "catalog-search.js",
+  "art": "assets/catalog-search.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
