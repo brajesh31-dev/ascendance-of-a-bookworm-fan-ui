@@ -1,0 +1,16 @@
+{
+  "component": "fictional-token-price",
+  "title": "Fictional Token Price",
+  "description": "Compute fictional copper token total for six books.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#quantity",
+      "value": "6"
+    }
+  ],
+  "expected": {
+    "selector": "#result",
+    "text": "44 tokens"
+  }
+}
