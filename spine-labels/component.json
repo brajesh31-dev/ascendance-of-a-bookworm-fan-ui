@@ -1,0 +1,18 @@
+{
+  "slug": "spine-labels",
+  "title": "Spine Labels",
+  "category": "Printing",
+  "description": "Generate a live book spine label using a short title and shelf identifier.",
+  "package": "@brajesh31-dev/ascendance-of-a-bookworm-spine-labels",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "spine-labels.css",
+  "script": "spine-labels.js",
+  "art": "assets/spine-labels.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
