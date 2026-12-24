@@ -1,0 +1,18 @@
+{
+  "slug": "return-date",
+  "title": "Return Date",
+  "category": "Reading",
+  "description": "Calculate a fictional library due date from the selected checkout date and loan length.",
+  "package": "@brajesh31-dev/ascendance-of-a-bookworm-return-date",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "return-date.css",
+  "script": "return-date.js",
+  "art": "assets/return-date.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
