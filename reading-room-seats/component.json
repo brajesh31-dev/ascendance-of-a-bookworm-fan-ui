@@ -1,0 +1,18 @@
+{
+  "slug": "reading-room-seats",
+  "title": "Reading Room Seats",
+  "category": "Archive",
+  "description": "Reserve sample library event seats on a simple room map with reserved positions disabled.",
+  "package": "@brajesh31-dev/ascendance-of-a-bookworm-reading-room-seats",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "reading-room-seats.css",
+  "script": "reading-room-seats.js",
+  "art": "assets/reading-room-seats.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
