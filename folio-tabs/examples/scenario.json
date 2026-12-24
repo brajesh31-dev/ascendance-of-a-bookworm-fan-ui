@@ -1,0 +1,19 @@
+{
+  "component": "folio-tabs",
+  "title": "Folio Tabs",
+  "description": "Select Gardens and pin its folio.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#tabs button:nth-child(3)"
+    },
+    {
+      "kind": "click",
+      "selector": "#pin"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1 PINNED"
+  }
+}
