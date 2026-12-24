@@ -1,0 +1,18 @@
+{
+  "slug": "reading-checklist",
+  "title": "Reading Checklist",
+  "category": "Reading",
+  "description": "Track completion of sample reading tasks with a progress indicator.",
+  "package": "@brajesh31-dev/ascendance-of-a-bookworm-reading-checklist",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "reading-checklist.css",
+  "script": "reading-checklist.js",
+  "art": "assets/reading-checklist.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
