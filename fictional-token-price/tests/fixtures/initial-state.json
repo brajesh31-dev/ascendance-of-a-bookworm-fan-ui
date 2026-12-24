@@ -1,0 +1,21 @@
+{
+  "summary": "LIVE RESULT",
+  "status": "Imaginary currency, not a real purchase.",
+  "controls": {
+    "unit": {
+      "value": "8",
+      "checked": null,
+      "disabled": false
+    },
+    "quantity": {
+      "value": "5",
+      "checked": null,
+      "disabled": false
+    },
+    "discount": {
+      "value": "4",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
