@@ -1,0 +1,18 @@
+{
+  "slug": "print-sheet-count",
+  "title": "Print Sheet Count",
+  "category": "Printing",
+  "description": "Estimate sample paper sheet count for an edition from page quantity and pages per sheet.",
+  "package": "@brajesh31-dev/ascendance-of-a-bookworm-print-sheet-count",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "print-sheet-count.css",
+  "script": "print-sheet-count.js",
+  "art": "assets/print-sheet-count.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
