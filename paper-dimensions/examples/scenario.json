@@ -1,0 +1,16 @@
+{
+  "component": "paper-dimensions",
+  "title": "Paper Dimensions",
+  "description": "Change the abstract page width to twenty.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#width",
+      "value": "20"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "20 × 18"
+  }
+}
