@@ -1,7 +1,7 @@
 {
   "name": "@brajesh31-dev/ascendance-of-a-bookworm-reading-overlap",
   "version": "0.1.0",
-  "description": "Compare two sample readers\u2019 selected genres and show their common preferences only.",
+  "description": "Compare two sample readers’ selected genres and show their common preferences only.",
   "license": "MIT",
   "files": [
     "index.html",
@@ -9,11 +9,19 @@
     "reading-overlap.js",
     "assets",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "component.json",
+    "contracts",
+    "types",
+    "design",
+    "docs",
+    "examples",
+    "tests"
   ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui.git",
     "directory": "reading-overlap"
-  }
+  },
+  "private": true
 }
