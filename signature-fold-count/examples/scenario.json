@@ -1,0 +1,16 @@
+{
+  "component": "signature-fold-count",
+  "title": "Signature Fold Count",
+  "description": "Set eight pages to fill two four-page signatures.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#count",
+      "value": "8"
+    }
+  ],
+  "expected": {
+    "selector": "#extra",
+    "text": "0 blank pages"
+  }
+}
