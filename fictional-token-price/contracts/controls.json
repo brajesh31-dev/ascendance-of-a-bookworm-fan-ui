@@ -1,0 +1,47 @@
+{
+  "component": "fictional-token-price",
+  "controls": [
+    {
+      "id": "unit",
+      "tag": "input",
+      "type": "number",
+      "label": "Tokens per book",
+      "value": "8",
+      "checked": null,
+      "disabled": false,
+      "min": "1",
+      "max": "100",
+      "step": "1",
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "quantity",
+      "tag": "input",
+      "type": "number",
+      "label": "Books",
+      "value": "5",
+      "checked": null,
+      "disabled": false,
+      "min": "1",
+      "max": "40",
+      "step": "1",
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "discount",
+      "tag": "input",
+      "type": "number",
+      "label": "Discount tokens",
+      "value": "4",
+      "checked": null,
+      "disabled": false,
+      "min": "0",
+      "max": "100",
+      "step": "1",
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
