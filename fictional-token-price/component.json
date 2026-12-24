@@ -1,0 +1,18 @@
+{
+  "slug": "fictional-token-price",
+  "title": "Fictional Token Price",
+  "category": "Printing",
+  "description": "Calculate a sample order total in fictional copper tokens with a fixed discount.",
+  "package": "@brajesh31-dev/ascendance-of-a-bookworm-fictional-token-price",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "fictional-token-price.css",
+  "script": "fictional-token-price.js",
+  "art": "assets/fictional-token-price.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
