@@ -1,0 +1,26 @@
+{
+  "summary": "3 DISTINCT INKS",
+  "status": "",
+  "controls": {
+    "blue": {
+      "value": "#263d61",
+      "checked": null,
+      "disabled": false
+    },
+    "rose": {
+      "value": "#92566b",
+      "checked": null,
+      "disabled": false
+    },
+    "gold": {
+      "value": "#b18a4d",
+      "checked": null,
+      "disabled": false
+    },
+    "export": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
