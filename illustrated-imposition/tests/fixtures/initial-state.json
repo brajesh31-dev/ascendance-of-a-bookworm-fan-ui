@@ -1,0 +1,31 @@
+{
+  "summary": "4 UNIQUE PAGES · VALID",
+  "status": "",
+  "controls": {
+    "position": {
+      "value": "0",
+      "checked": null,
+      "disabled": false
+    },
+    "place": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "undo": {
+      "value": "",
+      "checked": null,
+      "disabled": true
+    },
+    "mode": {
+      "value": "both",
+      "checked": null,
+      "disabled": false
+    },
+    "reset": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
