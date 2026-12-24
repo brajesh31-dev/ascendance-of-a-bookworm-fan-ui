@@ -1,0 +1,18 @@
+{
+  "slug": "typesetter-proof",
+  "title": "Typesetter Proof",
+  "category": "Printing",
+  "description": "Adjust line height and typography on an original sample paragraph.",
+  "package": "@brajesh31-dev/ascendance-of-a-bookworm-typesetter-proof",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "typesetter-proof.css",
+  "script": "typesetter-proof.js",
+  "art": "assets/typesetter-proof.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
