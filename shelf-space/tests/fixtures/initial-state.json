@@ -1,0 +1,16 @@
+{
+  "summary": "60% OCCUPIED",
+  "status": "",
+  "controls": {
+    "width": {
+      "value": "80",
+      "checked": null,
+      "disabled": false
+    },
+    "usedwidth": {
+      "value": "48",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
