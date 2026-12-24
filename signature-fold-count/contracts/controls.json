@@ -1,0 +1,19 @@
+{
+  "component": "signature-fold-count",
+  "controls": [
+    {
+      "id": "count",
+      "tag": "input",
+      "type": "number",
+      "label": "Page count",
+      "value": "14",
+      "checked": null,
+      "disabled": false,
+      "min": "1",
+      "max": "80",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
