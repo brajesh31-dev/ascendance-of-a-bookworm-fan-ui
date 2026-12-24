@@ -1,0 +1,15 @@
+{
+  "component": "reading-overlap",
+  "title": "Reading Overlap",
+  "description": "Toggle Nature for Reader 2; two genres overlap.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "[aria-label=\"Reader 2 Nature\"]"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "2 SHARED GENRES"
+  }
+}
