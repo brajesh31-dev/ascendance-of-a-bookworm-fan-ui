@@ -1,0 +1,20 @@
+{
+  "component": "reading-timer",
+  "title": "Reading Timer",
+  "description": "Set local timer to two seconds without starting it.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#seconds",
+      "value": "2"
+    },
+    {
+      "kind": "click",
+      "selector": "#reset"
+    }
+  ],
+  "expected": {
+    "selector": "#clock",
+    "text": "0:02"
+  }
+}
