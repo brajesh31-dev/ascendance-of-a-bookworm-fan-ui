@@ -1,0 +1,18 @@
+{
+  "slug": "circulation-desk",
+  "title": "Circulation Desk",
+  "category": "Reading",
+  "description": "Check sample library books out and return them locally with a clear inventory count.",
+  "package": "@brajesh31-dev/ascendance-of-a-bookworm-circulation-desk",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "circulation-desk.css",
+  "script": "circulation-desk.js",
+  "art": "assets/circulation-desk.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
