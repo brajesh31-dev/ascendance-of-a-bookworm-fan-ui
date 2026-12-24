@@ -1,0 +1,26 @@
+{
+  "summary": "0 NOTES",
+  "status": "",
+  "controls": {
+    "page": {
+      "value": "12",
+      "checked": null,
+      "disabled": false
+    },
+    "note": {
+      "value": "A wonderful page.",
+      "checked": null,
+      "disabled": false
+    },
+    "save": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "export": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
