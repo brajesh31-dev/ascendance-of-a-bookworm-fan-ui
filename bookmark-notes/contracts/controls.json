@@ -1,0 +1,61 @@
+{
+  "component": "bookmark-notes",
+  "controls": [
+    {
+      "id": "page",
+      "tag": "input",
+      "type": "number",
+      "label": "Page",
+      "value": "12",
+      "checked": null,
+      "disabled": false,
+      "min": "1",
+      "max": "200",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "note",
+      "tag": "textarea",
+      "type": "textarea",
+      "label": "Reflection",
+      "value": "A wonderful page.",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "save",
+      "tag": "button",
+      "type": "submit",
+      "label": "Save note",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "export",
+      "tag": "button",
+      "type": "submit",
+      "label": "Export notes",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
