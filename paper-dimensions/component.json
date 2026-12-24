@@ -1,0 +1,18 @@
+{
+  "slug": "paper-dimensions",
+  "title": "Paper Dimensions",
+  "category": "Bindery",
+  "description": "Preview an abstract page shape with adjustable width and height and calculated area.",
+  "package": "@brajesh31-dev/ascendance-of-a-bookworm-paper-dimensions",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "paper-dimensions.css",
+  "script": "paper-dimensions.js",
+  "art": "assets/paper-dimensions.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
