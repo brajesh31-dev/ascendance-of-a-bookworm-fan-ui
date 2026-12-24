@@ -1,0 +1,18 @@
+{
+  "slug": "reservation-queue",
+  "title": "Reservation Queue",
+  "category": "Reading",
+  "description": "Manage sample anonymous reservations for a fictional volume, serving first-in order.",
+  "package": "@brajesh31-dev/ascendance-of-a-bookworm-reservation-queue",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "reservation-queue.css",
+  "script": "reservation-queue.js",
+  "art": "assets/reservation-queue.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
