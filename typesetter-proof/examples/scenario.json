@@ -1,0 +1,21 @@
+{
+  "component": "typesetter-proof",
+  "title": "Typesetter Proof",
+  "description": "Set type size twenty-four and double leading.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#size",
+      "value": "24"
+    },
+    {
+      "kind": "value",
+      "selector": "#height",
+      "value": "2"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "24 PX · 2 LEADING"
+  }
+}
