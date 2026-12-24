@@ -1,0 +1,21 @@
+{
+  "summary": "DOUBLE BOOKPLATE",
+  "status": "",
+  "controls": {
+    "label": {
+      "value": "Library of Myne",
+      "checked": null,
+      "disabled": false
+    },
+    "mark": {
+      "value": "✦",
+      "checked": null,
+      "disabled": false
+    },
+    "border": {
+      "value": "double",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
