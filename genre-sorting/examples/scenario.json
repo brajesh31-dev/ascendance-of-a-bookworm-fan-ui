@@ -1,0 +1,19 @@
+{
+  "component": "genre-sorting",
+  "title": "Genre Sorting",
+  "description": "File the initial Garden Folio under Nature and check.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#place"
+    },
+    {
+      "kind": "click",
+      "selector": "#check"
+    }
+  ],
+  "expected": {
+    "selector": "#status",
+    "text": "1/3 correctly filed"
+  }
+}
