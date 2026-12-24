@@ -1,0 +1,21 @@
+{
+  "component": "catalog-search",
+  "title": "Catalog Search",
+  "description": "Intersect the Nature genre and Cloud query.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#genre",
+      "value": "Nature"
+    },
+    {
+      "kind": "value",
+      "selector": "#search",
+      "value": "Cloud"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1 BOOKS"
+  }
+}
