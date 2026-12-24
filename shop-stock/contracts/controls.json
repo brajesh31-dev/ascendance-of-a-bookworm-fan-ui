@@ -1,0 +1,47 @@
+{
+  "component": "shop-stock",
+  "controls": [
+    {
+      "id": "stock",
+      "tag": "input",
+      "type": "number",
+      "label": "Initial books",
+      "value": "30",
+      "checked": null,
+      "disabled": false,
+      "min": "0",
+      "max": "200",
+      "step": "1",
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "arrival",
+      "tag": "input",
+      "type": "number",
+      "label": "Arriving books",
+      "value": "12",
+      "checked": null,
+      "disabled": false,
+      "min": "0",
+      "max": "200",
+      "step": "1",
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "sold",
+      "tag": "input",
+      "type": "number",
+      "label": "Sample sales",
+      "value": "10",
+      "checked": null,
+      "disabled": false,
+      "min": "0",
+      "max": "400",
+      "step": "1",
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
