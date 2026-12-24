@@ -1,0 +1,18 @@
+{
+  "slug": "bookmark-notes",
+  "title": "Bookmark Notes",
+  "category": "Archive",
+  "description": "Attach a local reflection to a page number, edit it by saving again and export JSON.",
+  "package": "@brajesh31-dev/ascendance-of-a-bookworm-bookmark-notes",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "bookmark-notes.css",
+  "script": "bookmark-notes.js",
+  "art": "assets/bookmark-notes.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
