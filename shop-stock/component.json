@@ -1,0 +1,18 @@
+{
+  "slug": "shop-stock",
+  "title": "Shop Stock",
+  "category": "Printing",
+  "description": "Calculate fictional book stock after restocking and sample sales.",
+  "package": "@brajesh31-dev/ascendance-of-a-bookworm-shop-stock",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "shop-stock.css",
+  "script": "shop-stock.js",
+  "art": "assets/shop-stock.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
