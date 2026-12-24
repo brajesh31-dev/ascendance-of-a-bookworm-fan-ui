@@ -1,0 +1,16 @@
+{
+  "component": "book-box-packing",
+  "title": "Book Box Packing",
+  "description": "Fit fourteen sample books into two boxes of seven.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#capacity",
+      "value": "7"
+    }
+  ],
+  "expected": {
+    "selector": "#last",
+    "text": "Last box: 7 books"
+  }
+}
