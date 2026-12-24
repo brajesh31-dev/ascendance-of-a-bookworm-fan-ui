@@ -1,0 +1,61 @@
+{
+  "component": "reading-timer",
+  "controls": [
+    {
+      "id": "seconds",
+      "tag": "input",
+      "type": "number",
+      "label": "Seconds",
+      "value": "30",
+      "checked": null,
+      "disabled": false,
+      "min": "1",
+      "max": "3600",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "start",
+      "tag": "button",
+      "type": "submit",
+      "label": "Start",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "pause",
+      "tag": "button",
+      "type": "submit",
+      "label": "Pause",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "type": "submit",
+      "label": "Reset",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
