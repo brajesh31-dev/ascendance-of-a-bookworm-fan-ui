@@ -1,0 +1,16 @@
+{
+  "component": "shelf-space",
+  "title": "Shelf Space",
+  "description": "Allocate sixty of eighty shelf units.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#usedwidth",
+      "value": "60"
+    }
+  ],
+  "expected": {
+    "selector": "#remaining",
+    "text": "20 cm"
+  }
+}
