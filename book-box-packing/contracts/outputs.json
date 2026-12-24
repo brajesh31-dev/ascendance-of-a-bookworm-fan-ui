@@ -1,0 +1,25 @@
+{
+  "component": "book-box-packing",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "role": null
+    },
+    {
+      "id": "boxes",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "last",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "role": "status"
+    }
+  ]
+}
