@@ -1,0 +1,46 @@
+{
+  "component": "catalog-search",
+  "controls": [
+    {
+      "id": "search",
+      "tag": "input",
+      "type": "search",
+      "label": "Search",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "genre",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Genre",
+      "value": "All",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "All",
+          "label": "All"
+        },
+        {
+          "value": "Nature",
+          "label": "Nature"
+        },
+        {
+          "value": "Tales",
+          "label": "Tales"
+        }
+      ]
+    }
+  ]
+}
