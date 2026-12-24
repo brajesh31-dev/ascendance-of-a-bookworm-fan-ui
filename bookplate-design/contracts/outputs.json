@@ -1,0 +1,30 @@
+{
+  "component": "bookplate-design",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "role": null
+    },
+    {
+      "id": "plate",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "motif",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "name",
+      "tag": "strong",
+      "role": null
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "role": "status"
+    }
+  ]
+}
