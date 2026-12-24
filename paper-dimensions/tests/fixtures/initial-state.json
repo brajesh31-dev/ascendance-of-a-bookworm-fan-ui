@@ -1,0 +1,16 @@
+{
+  "summary": "12 × 18",
+  "status": "",
+  "controls": {
+    "width": {
+      "value": "12",
+      "checked": null,
+      "disabled": false
+    },
+    "height": {
+      "value": "18",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
