@@ -1,0 +1,21 @@
+{
+  "component": "return-date",
+  "title": "Return Date",
+  "description": "Add eight days to a fixed December sample date.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#start",
+      "value": "2026-12-24"
+    },
+    {
+      "kind": "value",
+      "selector": "#days",
+      "value": "8"
+    }
+  ],
+  "expected": {
+    "selector": "#due",
+    "text": "2027-01-01"
+  }
+}
