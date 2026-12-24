@@ -1,0 +1,30 @@
+{
+  "component": "spine-labels",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "role": null
+    },
+    {
+      "id": "spine",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "title-out",
+      "tag": "strong",
+      "role": null
+    },
+    {
+      "id": "shelf-out",
+      "tag": "span",
+      "role": null
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "role": "status"
+    }
+  ]
+}
