@@ -1,0 +1,18 @@
+{
+  "slug": "signature-fold-count",
+  "title": "Signature Fold Count",
+  "category": "Bindery",
+  "description": "Model how many four-page folded signatures are needed for a sample book and show unused pages.",
+  "package": "@brajesh31-dev/ascendance-of-a-bookworm-signature-fold-count",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "signature-fold-count.css",
+  "script": "signature-fold-count.js",
+  "art": "assets/signature-fold-count.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
