@@ -1,0 +1,105 @@
+{
+  "component": "illustrated-imposition",
+  "controls": [
+    {
+      "id": "position",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Page position",
+      "value": "0",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "0",
+          "label": "Page 1"
+        },
+        {
+          "value": "1",
+          "label": "Page 2"
+        },
+        {
+          "value": "2",
+          "label": "Page 3"
+        },
+        {
+          "value": "3",
+          "label": "Page 4"
+        }
+      ]
+    },
+    {
+      "id": "place",
+      "tag": "button",
+      "type": "submit",
+      "label": "Swap selected page into position",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "undo",
+      "tag": "button",
+      "type": "submit",
+      "label": "Undo",
+      "value": "",
+      "checked": null,
+      "disabled": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "mode",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Preview",
+      "value": "both",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "both",
+          "label": "Both sides"
+        },
+        {
+          "value": "front",
+          "label": "Front"
+        },
+        {
+          "value": "back",
+          "label": "Back"
+        }
+      ]
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "type": "submit",
+      "label": "Reset order",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
