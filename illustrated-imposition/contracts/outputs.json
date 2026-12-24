@@ -1,0 +1,30 @@
+{
+  "component": "illustrated-imposition",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "role": null
+    },
+    {
+      "id": "pages",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "sheets",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "reading",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "role": "status"
+    }
+  ]
+}
