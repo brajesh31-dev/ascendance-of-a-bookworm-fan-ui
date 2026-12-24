@@ -1,0 +1,61 @@
+{
+  "component": "illuminated-palette",
+  "controls": [
+    {
+      "id": "blue",
+      "tag": "input",
+      "type": "color",
+      "label": "Sapphire",
+      "value": "#263d61",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "rose",
+      "tag": "input",
+      "type": "color",
+      "label": "Rose",
+      "value": "#92566b",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "gold",
+      "tag": "input",
+      "type": "color",
+      "label": "Gold",
+      "value": "#b18a4d",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "export",
+      "tag": "button",
+      "type": "submit",
+      "label": "Export palette",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
