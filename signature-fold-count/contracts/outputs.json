@@ -1,0 +1,25 @@
+{
+  "component": "signature-fold-count",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "role": null
+    },
+    {
+      "id": "signature",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "extra",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "role": "status"
+    }
+  ]
+}
