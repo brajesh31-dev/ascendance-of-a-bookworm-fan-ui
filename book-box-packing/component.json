@@ -1,0 +1,18 @@
+{
+  "slug": "book-box-packing",
+  "title": "Book Box Packing",
+  "category": "Printing",
+  "description": "Preview number of sample book boxes and books in the final box.",
+  "package": "@brajesh31-dev/ascendance-of-a-bookworm-book-box-packing",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "book-box-packing.css",
+  "script": "book-box-packing.js",
+  "art": "assets/book-box-packing.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
