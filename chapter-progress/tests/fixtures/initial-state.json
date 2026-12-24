@@ -1,0 +1,16 @@
+{
+  "summary": "25% COMPLETE",
+  "status": "",
+  "controls": {
+    "total": {
+      "value": "20",
+      "checked": null,
+      "disabled": false
+    },
+    "done": {
+      "value": "5",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
