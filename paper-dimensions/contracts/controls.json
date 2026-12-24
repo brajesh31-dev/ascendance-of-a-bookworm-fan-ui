@@ -1,0 +1,33 @@
+{
+  "component": "paper-dimensions",
+  "controls": [
+    {
+      "id": "width",
+      "tag": "input",
+      "type": "range",
+      "label": "Width units",
+      "value": "12",
+      "checked": null,
+      "disabled": false,
+      "min": "5",
+      "max": "30",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "height",
+      "tag": "input",
+      "type": "range",
+      "label": "Height units",
+      "value": "18",
+      "checked": null,
+      "disabled": false,
+      "min": "5",
+      "max": "30",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
