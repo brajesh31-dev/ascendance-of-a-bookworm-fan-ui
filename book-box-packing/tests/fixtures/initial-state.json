@@ -1,0 +1,16 @@
+{
+  "summary": "3 BOXES",
+  "status": "",
+  "controls": {
+    "books": {
+      "value": "14",
+      "checked": null,
+      "disabled": false
+    },
+    "capacity": {
+      "value": "5",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
