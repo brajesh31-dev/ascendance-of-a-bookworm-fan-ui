@@ -9,11 +9,19 @@
     "genre-sorting.js",
     "assets",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "component.json",
+    "contracts",
+    "types",
+    "design",
+    "docs",
+    "examples",
+    "tests"
   ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui.git",
     "directory": "genre-sorting"
-  }
+  },
+  "private": true
 }
