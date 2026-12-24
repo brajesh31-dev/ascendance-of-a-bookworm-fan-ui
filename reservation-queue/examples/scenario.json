@@ -1,0 +1,19 @@
+{
+  "component": "reservation-queue",
+  "title": "Reservation Queue",
+  "description": "Join as Reader C and serve first-in Reader A.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#join"
+    },
+    {
+      "kind": "click",
+      "selector": "#serve"
+    }
+  ],
+  "expected": {
+    "selector": "#queue .card:first-child",
+    "text": "1. Reader B"
+  }
+}
