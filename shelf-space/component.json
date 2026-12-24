@@ -1,0 +1,18 @@
+{
+  "slug": "shelf-space",
+  "title": "Shelf Space",
+  "category": "Bindery",
+  "description": "Visualize remaining shelf space from size and book widths with a live shelf bar.",
+  "package": "@brajesh31-dev/ascendance-of-a-bookworm-shelf-space",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "shelf-space.css",
+  "script": "shelf-space.js",
+  "art": "assets/shelf-space.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
