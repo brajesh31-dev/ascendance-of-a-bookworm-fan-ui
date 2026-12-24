@@ -1,0 +1,21 @@
+{
+  "summary": "18 PX · 1.5 LEADING",
+  "status": "",
+  "controls": {
+    "size": {
+      "value": "18",
+      "checked": null,
+      "disabled": false
+    },
+    "height": {
+      "value": "1.5",
+      "checked": null,
+      "disabled": false
+    },
+    "face": {
+      "value": "Georgia",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
