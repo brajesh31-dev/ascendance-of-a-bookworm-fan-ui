@@ -1,0 +1,24 @@
+{
+  "component": "illustrated-imposition",
+  "title": "Illustrated Imposition",
+  "description": "Swap Tuuli into the first page and inspect the new reading order with only the back sheet displayed.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "[aria-label=\"Tuuli · cover\"]"
+    },
+    {
+      "kind": "click",
+      "selector": "#place"
+    },
+    {
+      "kind": "value",
+      "selector": "#mode",
+      "value": "back"
+    }
+  ],
+  "expected": {
+    "selector": "#reading",
+    "text": "Reading order: Tuuli → Ferdinand → Lutz → Rozemyne"
+  }
+}
