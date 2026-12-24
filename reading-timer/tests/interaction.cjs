@@ -1,0 +1,3 @@
+const assert=require('node:assert/strict');
+// Behavioral assertions for this component only. See tools/test-components.cjs for the shared runner.
+module.exports={name:"reading-timer",run:async(page,downloadFile)=>{await page.locator('#seconds').fill('2');await page.locator('#start').click();assert.equal(await page.locator('#summary').textContent(),'RUNNING');await page.waitForFunction(()=>document.querySelector('#summary').textContent==='COMPLETE');assert.equal(await page.locator('#clock').textContent(),'0:00');await page.locator('#reset').click();assert.equal(await page.locator('#clock').textContent(),'0:02');}};
