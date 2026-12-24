@@ -1,0 +1,16 @@
+{
+  "component": "print-sheet-count",
+  "title": "Print Sheet Count",
+  "description": "Set twenty-five sample pages in a ten-copy edition.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#pages",
+      "value": "25"
+    }
+  ],
+  "expected": {
+    "selector": "#result",
+    "text": "70 sheets"
+  }
+}
