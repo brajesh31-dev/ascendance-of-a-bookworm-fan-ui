@@ -1,0 +1,18 @@
+{
+  "slug": "illustrated-imposition",
+  "title": "Illustrated Imposition",
+  "category": "Bindery",
+  "description": "Arrange four original illustrated folio pages and see both sides of a folded four-page booklet. Validate the page order and undo edits.",
+  "package": "@brajesh31-dev/ascendance-of-a-bookworm-illustrated-imposition",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "illustrated-imposition.css",
+  "script": "illustrated-imposition.js",
+  "art": "assets/illustrated-imposition.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
