@@ -1,0 +1,21 @@
+{
+  "summary": "LIVE RESULT",
+  "status": "Negative means sample stock is insufficient.",
+  "controls": {
+    "stock": {
+      "value": "30",
+      "checked": null,
+      "disabled": false
+    },
+    "arrival": {
+      "value": "12",
+      "checked": null,
+      "disabled": false
+    },
+    "sold": {
+      "value": "10",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
