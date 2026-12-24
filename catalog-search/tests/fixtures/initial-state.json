@@ -1,0 +1,16 @@
+{
+  "summary": "4 BOOKS",
+  "status": "",
+  "controls": {
+    "search": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "genre": {
+      "value": "All",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
