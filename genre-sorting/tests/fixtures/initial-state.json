@@ -1,0 +1,26 @@
+{
+  "summary": "0/3 FILED",
+  "status": "",
+  "controls": {
+    "book": {
+      "value": "Garden Folio",
+      "checked": null,
+      "disabled": false
+    },
+    "shelf": {
+      "value": "Nature",
+      "checked": null,
+      "disabled": false
+    },
+    "place": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "check": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
