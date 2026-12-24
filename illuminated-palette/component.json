@@ -1,0 +1,18 @@
+{
+  "slug": "illuminated-palette",
+  "title": "Illuminated Palette",
+  "category": "Bindery",
+  "description": "Build an original ornamental color strip with three adjustable inks and export palette values.",
+  "package": "@brajesh31-dev/ascendance-of-a-bookworm-illuminated-palette",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "illuminated-palette.css",
+  "script": "illuminated-palette.js",
+  "art": "assets/illuminated-palette.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
