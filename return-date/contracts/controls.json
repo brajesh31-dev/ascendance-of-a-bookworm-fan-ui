@@ -1,0 +1,33 @@
+{
+  "component": "return-date",
+  "controls": [
+    {
+      "id": "start",
+      "tag": "input",
+      "type": "date",
+      "label": "Checkout date",
+      "value": "2026-12-24",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "days",
+      "tag": "input",
+      "type": "number",
+      "label": "Loan days",
+      "value": "7",
+      "checked": null,
+      "disabled": false,
+      "min": "1",
+      "max": "60",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
