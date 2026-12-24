@@ -1,0 +1,18 @@
+{
+  "slug": "stained-glass-tiles",
+  "title": "Stained Glass Tiles",
+  "category": "Archive",
+  "description": "Create a symmetrical decorative stained-glass pattern by cycling colors in paired mirror tiles.",
+  "package": "@brajesh31-dev/ascendance-of-a-bookworm-stained-glass-tiles",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "stained-glass-tiles.css",
+  "script": "stained-glass-tiles.js",
+  "art": "assets/stained-glass-tiles.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
