@@ -1,0 +1,21 @@
+{
+  "summary": "LIVE RESULT",
+  "status": "Each copy rounds up separately.",
+  "controls": {
+    "pages": {
+      "value": "24",
+      "checked": null,
+      "disabled": false
+    },
+    "count": {
+      "value": "10",
+      "checked": null,
+      "disabled": false
+    },
+    "impose": {
+      "value": "4",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
