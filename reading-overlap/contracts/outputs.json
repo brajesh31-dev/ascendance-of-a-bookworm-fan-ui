@@ -1,0 +1,25 @@
+{
+  "component": "reading-overlap",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "role": null
+    },
+    {
+      "id": "common",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "choices",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "role": "status"
+    }
+  ]
+}
