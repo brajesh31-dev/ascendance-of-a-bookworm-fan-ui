@@ -1,0 +1,47 @@
+{
+  "component": "print-sheet-count",
+  "controls": [
+    {
+      "id": "pages",
+      "tag": "input",
+      "type": "number",
+      "label": "Pages per volume",
+      "value": "24",
+      "checked": null,
+      "disabled": false,
+      "min": "1",
+      "max": "300",
+      "step": "1",
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "count",
+      "tag": "input",
+      "type": "number",
+      "label": "Edition copies",
+      "value": "10",
+      "checked": null,
+      "disabled": false,
+      "min": "1",
+      "max": "300",
+      "step": "1",
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "impose",
+      "tag": "input",
+      "type": "number",
+      "label": "Pages per sheet",
+      "value": "4",
+      "checked": null,
+      "disabled": false,
+      "min": "1",
+      "max": "8",
+      "step": "1",
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
