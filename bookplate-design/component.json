@@ -1,0 +1,18 @@
+{
+  "slug": "bookplate-design",
+  "title": "Bookplate Design",
+  "category": "Bindery",
+  "description": "Create an original bookplate with a label, decorative motif and border style.",
+  "package": "@brajesh31-dev/ascendance-of-a-bookworm-bookplate-design",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "bookplate-design.css",
+  "script": "bookplate-design.js",
+  "art": "assets/bookplate-design.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
