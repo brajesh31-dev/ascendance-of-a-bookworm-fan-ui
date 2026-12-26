@@ -6,9 +6,8 @@ Use Node 20+ for development. Production demos have no runtime package dependenc
 npm test
 npm run test:security
 npm run test:pack
-npm ci --prefix tools/test-runtime --ignore-scripts
-tools/test-runtime/node_modules/.bin/playwright install --only-shell chromium
-export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
+# Use an already available compatible Playwright/Chromium runtime
+# Set PLAYWRIGHT_MODULE to its installed module path as needed
 npm run test:browser
 npm run test:examples
 ```
@@ -27,8 +26,8 @@ If the managed browser installer is unavailable, an already-installed Chromium e
 | Original browser | 25 standalone panels + gallery at three widths | 78 actual interaction/viewport cases |
 | Example browser | independent iframe example for each panel, three widths | 75 verified fixture cases |
 | Source package | each of 25 + umbrella, clean temporary install/cache | 26 explicit offline archive installs |
-| Code-only staging | equivalent package set, neutral SVGs, SHA256/512 | 26 offline installs, approved archive paths |
-| Code-only browser & examples | same staged source and fixture behavior | 153 actual cases |
+| Historical neutral staging | prior neutral SVG/HTML archive design | v0.1.0 evidence only, not candidate |
+| Proposed consumer verification | exact installed JS/CSS and separate authorized markup fixture | pending, 24 candidates plus umbrella |
 | Built Pages examples | explicit 205-file runtime/example artifact | 75 actual cases and 205 exact source bytes |
 
 These counts describe the implemented suite, not a claim that future runs cannot fail. Source and code-only production runtimes have zero npm dependencies. The browser development runtime is version/integrity locked and audited independently. Advisory audit and managed browser downloads require access to their official services. If an installer fails, record the failure, do not claim managed CI success based only on an already-installed local browser.
@@ -61,6 +60,11 @@ For visual feedback, activate Stained Glass Tile 1 with mirror checked; Tile 4 r
 
 ## Package archive evidence
 
-The offline gates use fresh temporary directories, explicit offline configuration, no lifecycle scripts, and validate installed files. Inspect archive names and content rather than relying on working local node_modules. The umbrella must contain the gallery and all component package entry points. Standalone artifacts must include their own sibling CSS/JS, art, metadata, fixture, example and tests. The neutral staged variant must include SVG replacement rather than fan WebPs.
+The offline gates use fresh temporary directories, explicit offline configuration, no lifecycle scripts, and validate installed files. Inspect archive names and content rather than relying on working local node_modules. The legacy source umbrella contains gallery and all 25 component entry points; proposed original-code-only umbrella contains only 24 eligible runtimes and reviewed declarations/docs/license/metadata. Legacy standalone source archives include sibling CSS/JS, artwork, metadata, example fixtures and tests. In the proposed candidate, only audited original runtime/declaration and reviewed license/docs/metadata are eligible. Historical neutral stage included SVG replacement; proposed v0.1.1 includes neither source nor replacement art, markup or examples.
 
 Before dispatching any publication, ensure the checked archive is the actual one being published. Compute digest bytes and compare to generated manifests. A version conflict or mismatch is not resolved by overwriting. Read [release](RELEASE.md) for exact preflight and retry boundaries.
+
+
+## Proposed narrower candidate evidence
+
+Illustrated Imposition contains named franchise identities and an artwork-linked CSS atlas; hold it source-only. Remaining 24 candidates plus umbrella require exact original JS/CSS path/byte validation and audited existing type-only declarations, no markup/art/examples. Use separately authorized source markup as browser fixture outside the package. Assert installed JS/CSS URLs/bytes and native output, rejecting source fallback. Historical neutral tests do not satisfy this new scope. Actual npm staging, registry polling and publication remain deferred.
