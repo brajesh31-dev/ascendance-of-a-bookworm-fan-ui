@@ -1,0 +1,1112 @@
+{
+  "schemaVersion": 1,
+  "sourceBaseline": "b4a1d01bb21266d1108366f9f0b7143be1b0afbc",
+  "repo": "brajesh31-dev/ascendance-of-a-bookworm-fan-ui",
+  "version": "0.1.1",
+  "licenseSha256": "d0dae9bc00b5d2dbcee4d111a9e282c67a899c8617f779999483724b8802a24b",
+  "umbrellaBaseName": "ascendance-of-a-bookworm-fan-ui",
+  "currentControls": 25,
+  "held": [
+    {
+      "slug": "illustrated-imposition",
+      "reasons": [
+        "CSS references excluded fan artwork assets/illustrated-imposition.webp; JS hardcodes named franchise characters. Entire original component and its type contract stay source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "illustrated-imposition/illustrated-imposition.js": "a5be0148e4b2af23bcb2b05dd0ee83ba40c9232e3da6e8e9b67947ed5f097873",
+        "illustrated-imposition/illustrated-imposition.css": "fce3439d4aea365989a038ffc8a7170d333fd3461daf7dd7153ba28f17c0796a",
+        "illustrated-imposition/types/component.d.ts": "46e254b1a1960d74783877b8c6f0588eac534957bedc25c88d83d95186aefcbb"
+      }
+    }
+  ],
+  "eligible": [
+    {
+      "slug": "signature-fold-count",
+      "baseName": "ascendance-of-a-bookworm-signature-fold-count",
+      "description": "Model how many four-page folded signatures are needed for a sample book and show unused pages.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "signature",
+          "element": "div"
+        },
+        {
+          "id": "extra",
+          "element": "div"
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "number",
+          "value": "14",
+          "min": "1",
+          "max": "80"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "signature-fold-count/signature-fold-count.js": "cab371127cac7a53cafd0c10fbdffe1849f6e1a7fd61392838bcb4fe60e67577",
+        "signature-fold-count/signature-fold-count.css": "79fba924fbd8d7ce804809859aa663a5485ec52afc9dc8e73b14c26b49ac7ef3",
+        "signature-fold-count/types/component.d.ts": "96810685fd8075ff4f73b60e2b489eea7d8ba95ba6d99dd8c8df918e44c0d7d0"
+      }
+    },
+    {
+      "slug": "shelf-space",
+      "baseName": "ascendance-of-a-bookworm-shelf-space",
+      "description": "Visualize remaining shelf space from size and book widths with a live shelf bar.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "shelf",
+          "element": "div"
+        },
+        {
+          "id": "used",
+          "element": "div"
+        },
+        {
+          "id": "remaining",
+          "element": "div"
+        },
+        {
+          "id": "width",
+          "element": "input",
+          "type": "number",
+          "value": "80",
+          "min": "10",
+          "max": "200"
+        },
+        {
+          "id": "usedwidth",
+          "element": "input",
+          "type": "number",
+          "value": "48",
+          "min": "0",
+          "max": "200"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "shelf-space/shelf-space.js": "7054babbffc146f239ee203c29a52ba2ab2862342f5d5ffeb8356c79b9396476",
+        "shelf-space/shelf-space.css": "a026066b77d73b8cf02bff98b07c41ea540a5870e5250ebfadb5015ce54c0bd3",
+        "shelf-space/types/component.d.ts": "63613315d1ec9f8cb22c57947b6fcdfcb2931b1aa4ed23a833c356aefc9a4891"
+      }
+    },
+    {
+      "slug": "folio-tabs",
+      "baseName": "ascendance-of-a-bookworm-folio-tabs",
+      "description": "Select and pin a folio section; clear pinned tabs independently while retaining selected page.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tabs",
+          "element": "div"
+        },
+        {
+          "id": "page",
+          "element": "div"
+        },
+        {
+          "id": "pin",
+          "element": "button"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "pins",
+          "element": "div"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "folio-tabs/folio-tabs.js": "624261d874be1b68896e4abf80e624cee510ad9c215f15f3cece02bdb18814c2",
+        "folio-tabs/folio-tabs.css": "5057013e11d9a0e3a05e5b96d84e51246299709b8377ea41ac2893273258944e",
+        "folio-tabs/types/component.d.ts": "4e4162fb3473e686a1f8333a3f87b52645da4c2eed7a2ece2ff2aa3d54f0fa5f"
+      }
+    },
+    {
+      "slug": "paper-dimensions",
+      "baseName": "ascendance-of-a-bookworm-paper-dimensions",
+      "description": "Preview an abstract page shape with adjustable width and height and calculated area.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "paper",
+          "element": "div"
+        },
+        {
+          "id": "area",
+          "element": "div"
+        },
+        {
+          "id": "width",
+          "element": "input",
+          "type": "range",
+          "value": "12",
+          "min": "5",
+          "max": "30"
+        },
+        {
+          "id": "height",
+          "element": "input",
+          "type": "range",
+          "value": "18",
+          "min": "5",
+          "max": "30"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "paper-dimensions/paper-dimensions.js": "82b2e6ec466c8fc4f5319ffad00c176a4baccda67aa8fb3305a01ac522f0f34f",
+        "paper-dimensions/paper-dimensions.css": "378de7bac568b7388b80a7e4ff7ae4fb085566404ded0f09489f058cb2f08da7",
+        "paper-dimensions/types/component.d.ts": "5122c9df94205171ac2c5d2bb4b07c6f4dcd19e18966a6ffe9b7ed93694f9e2a"
+      }
+    },
+    {
+      "slug": "bookplate-design",
+      "baseName": "ascendance-of-a-bookworm-bookplate-design",
+      "description": "Create an original bookplate with a label, decorative motif and border style.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "plate",
+          "element": "div"
+        },
+        {
+          "id": "motif",
+          "element": "div"
+        },
+        {
+          "id": "name",
+          "element": "strong"
+        },
+        {
+          "id": "label",
+          "element": "input",
+          "value": "Library A",
+          "maxlength": "32"
+        },
+        {
+          "id": "mark",
+          "element": "select",
+          "options": [
+            {
+              "value": "✦"
+            },
+            {
+              "value": "❧"
+            },
+            {
+              "value": "◇"
+            }
+          ]
+        },
+        {
+          "id": "border",
+          "element": "select",
+          "options": [
+            {
+              "value": "double"
+            },
+            {
+              "value": "solid"
+            },
+            {
+              "value": "dashed"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "bookplate-design/bookplate-design.js": "fa8323b08c449efa9878ab87e50305455c7aa29f572acdb6da17c7c756a291c5",
+        "bookplate-design/bookplate-design.css": "dcf4ae60894c67b721bec6f9ed69a647e9e852b3ecf41e7cc1f199f8d5b96e63",
+        "bookplate-design/types/component.d.ts": "de945fb3217ed6a098f6816493bbb145c864fe446ead2f7bb3fc272de3601ebd"
+      }
+    },
+    {
+      "slug": "illuminated-palette",
+      "baseName": "ascendance-of-a-bookworm-illuminated-palette",
+      "description": "Build an original ornamental color strip with three adjustable inks and export palette values.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "swatches",
+          "element": "div"
+        },
+        {
+          "id": "blue",
+          "element": "input",
+          "type": "color",
+          "value": "#263d61"
+        },
+        {
+          "id": "rose",
+          "element": "input",
+          "type": "color",
+          "value": "#92566b"
+        },
+        {
+          "id": "gold",
+          "element": "input",
+          "type": "color",
+          "value": "#b18a4d"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "illuminated-palette/illuminated-palette.js": "22ff6380ab846f8060bdff4390e11912e1ce0455d7e06ff745c34ffa2c1b610f",
+        "illuminated-palette/illuminated-palette.css": "909afda275c27797d79cedd001cd00c4ace731d178fcbf4088954f7b5596ac27",
+        "illuminated-palette/types/component.d.ts": "cd9a34c41536aab4f5bee0a715fb99f31ea76487d0e3f87730df26d697523862"
+      }
+    },
+    {
+      "slug": "circulation-desk",
+      "baseName": "ascendance-of-a-bookworm-circulation-desk",
+      "description": "Check sample library books out and return them locally with a clear inventory count.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "books",
+          "element": "div"
+        },
+        {
+          "id": "return",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "circulation-desk/circulation-desk.js": "54de2b512745af632fc717e8e0b440ba6be95deebd5678c88f592abb62e46271",
+        "circulation-desk/circulation-desk.css": "c0b84055cb668f16d65c117f3e39aa65bded1dbed5a44e43b231dd76f9d8d200",
+        "circulation-desk/types/component.d.ts": "3eb19ee8af8815c90e33d5c9cc595ffbd0144dbf4f8a777d97c2564c1ec66434"
+      }
+    },
+    {
+      "slug": "return-date",
+      "baseName": "ascendance-of-a-bookworm-return-date",
+      "description": "Calculate a fictional library due date from the selected checkout date and loan length.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "due",
+          "element": "div"
+        },
+        {
+          "id": "start",
+          "element": "input",
+          "type": "date",
+          "value": "2026-12-24"
+        },
+        {
+          "id": "days",
+          "element": "input",
+          "type": "number",
+          "value": "7",
+          "min": "1",
+          "max": "60"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "return-date/return-date.js": "983cb05b59e43909078c11adaad3f89b81fc7a5963340ba29b108b39bb865420",
+        "return-date/return-date.css": "5057013e11d9a0e3a05e5b96d84e51246299709b8377ea41ac2893273258944e",
+        "return-date/types/component.d.ts": "8e736e4aed4b7170258a5fa07223fa7894a1fc7182dbf430dbefa07d3875dff2"
+      }
+    },
+    {
+      "slug": "reservation-queue",
+      "baseName": "ascendance-of-a-bookworm-reservation-queue",
+      "description": "Manage sample anonymous reservations for a fictional volume, serving first-in order.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "queue",
+          "element": "div"
+        },
+        {
+          "id": "alias",
+          "element": "input",
+          "value": "Reader C",
+          "maxlength": "24"
+        },
+        {
+          "id": "join",
+          "element": "button"
+        },
+        {
+          "id": "serve",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "reservation-queue/reservation-queue.js": "3155bb72255c31a360f6e8b386f65fe618f1a3d0b5366b59ebcac8ff164a0329",
+        "reservation-queue/reservation-queue.css": "db355f3122517794e4141c7579b24ff71de54170e9c8ca76da123b7e83b0beb4",
+        "reservation-queue/types/component.d.ts": "f7db74795cc63f546d62e35782b43695026603af0450e94ebe77a275b421ac50"
+      }
+    },
+    {
+      "slug": "catalog-search",
+      "baseName": "ascendance-of-a-bookworm-catalog-search",
+      "description": "Filter original fictional book titles by genre and search text.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "catalog",
+          "element": "div"
+        },
+        {
+          "id": "search",
+          "element": "input",
+          "type": "search"
+        },
+        {
+          "id": "genre",
+          "element": "select",
+          "options": [
+            {
+              "value": "All"
+            },
+            {
+              "value": "Nature"
+            },
+            {
+              "value": "Tales"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "catalog-search/catalog-search.js": "4eea48f5d577a4667eda3737c8f48f0b88ecdf328d18ce148fa9f1f58dab8fdc",
+        "catalog-search/catalog-search.css": "db355f3122517794e4141c7579b24ff71de54170e9c8ca76da123b7e83b0beb4",
+        "catalog-search/types/component.d.ts": "60efa920e18d2b91854597169152ed03faa47efc72dc3b06ceb762f34de2277c"
+      }
+    },
+    {
+      "slug": "reading-timer",
+      "baseName": "ascendance-of-a-bookworm-reading-timer",
+      "description": "Start, pause and reset a local reading countdown. No sound or notification is sent.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "clock",
+          "element": "div"
+        },
+        {
+          "id": "progress",
+          "element": "progress"
+        },
+        {
+          "id": "seconds",
+          "element": "input",
+          "type": "number",
+          "value": "30",
+          "min": "1",
+          "max": "3600"
+        },
+        {
+          "id": "start",
+          "element": "button"
+        },
+        {
+          "id": "pause",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "reading-timer/reading-timer.js": "2cb13edd66d21df1372361a3479611773a137077107c0edbcf1c927f7a56867f",
+        "reading-timer/reading-timer.css": "5057013e11d9a0e3a05e5b96d84e51246299709b8377ea41ac2893273258944e",
+        "reading-timer/types/component.d.ts": "e39d9bf082f0b3e83eaafe7ed1434e52441562ef0fe5461b3953a0c8e1d35c00"
+      }
+    },
+    {
+      "slug": "reading-checklist",
+      "baseName": "ascendance-of-a-bookworm-reading-checklist",
+      "description": "Track completion of sample reading tasks with a progress indicator.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "progress",
+          "element": "progress",
+          "max": "4"
+        },
+        {
+          "id": "tasks",
+          "element": "div"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "reading-checklist/reading-checklist.js": "f4074e19a7d0315a97ccce081f296a2d895bb94e42d59a71a7115ac5de2d20fd",
+        "reading-checklist/reading-checklist.css": "c0b84055cb668f16d65c117f3e39aa65bded1dbed5a44e43b231dd76f9d8d200",
+        "reading-checklist/types/component.d.ts": "ed9b748821835d5c0a4ef26bca6ba30895c15a670a52d11882818ff43204e846"
+      }
+    },
+    {
+      "slug": "shop-stock",
+      "baseName": "ascendance-of-a-bookworm-shop-stock",
+      "description": "Calculate fictional book stock after restocking and sample sales.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "result",
+          "element": "div"
+        },
+        {
+          "id": "stock",
+          "element": "input",
+          "type": "number",
+          "value": "30",
+          "min": "0",
+          "max": "200",
+          "step": "1"
+        },
+        {
+          "id": "arrival",
+          "element": "input",
+          "type": "number",
+          "value": "12",
+          "min": "0",
+          "max": "200",
+          "step": "1"
+        },
+        {
+          "id": "sold",
+          "element": "input",
+          "type": "number",
+          "value": "10",
+          "min": "0",
+          "max": "400",
+          "step": "1"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "shop-stock/shop-stock.js": "2dd0478de83874e346bb06f0546352d6c2295236224797dee1fbc60911f6e4be",
+        "shop-stock/shop-stock.css": "5057013e11d9a0e3a05e5b96d84e51246299709b8377ea41ac2893273258944e",
+        "shop-stock/types/component.d.ts": "2f4c43c4ec2bb9d0a2f81309f268f774d20aca27b3e62bdd40f155c401044578"
+      }
+    },
+    {
+      "slug": "print-sheet-count",
+      "baseName": "ascendance-of-a-bookworm-print-sheet-count",
+      "description": "Estimate sample paper sheet count for an edition from page quantity and pages per sheet.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "result",
+          "element": "div"
+        },
+        {
+          "id": "pages",
+          "element": "input",
+          "type": "number",
+          "value": "24",
+          "min": "1",
+          "max": "300",
+          "step": "1"
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "number",
+          "value": "10",
+          "min": "1",
+          "max": "300",
+          "step": "1"
+        },
+        {
+          "id": "impose",
+          "element": "input",
+          "type": "number",
+          "value": "4",
+          "min": "1",
+          "max": "8",
+          "step": "1"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "print-sheet-count/print-sheet-count.js": "9fdc28b79c07f0ac25b3332af5ee8531562c1c1a6ee33fb4f97c2dfce4c4d047",
+        "print-sheet-count/print-sheet-count.css": "db355f3122517794e4141c7579b24ff71de54170e9c8ca76da123b7e83b0beb4",
+        "print-sheet-count/types/component.d.ts": "89da90ef84688e128966019d7883704540de63a522f9fe409153d8f5591f92b9"
+      }
+    },
+    {
+      "slug": "fictional-token-price",
+      "baseName": "ascendance-of-a-bookworm-fictional-token-price",
+      "description": "Calculate a sample order total in fictional copper tokens with a fixed discount.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "result",
+          "element": "div"
+        },
+        {
+          "id": "unit",
+          "element": "input",
+          "type": "number",
+          "value": "8",
+          "min": "1",
+          "max": "100",
+          "step": "1"
+        },
+        {
+          "id": "quantity",
+          "element": "input",
+          "type": "number",
+          "value": "5",
+          "min": "1",
+          "max": "40",
+          "step": "1"
+        },
+        {
+          "id": "discount",
+          "element": "input",
+          "type": "number",
+          "value": "4",
+          "min": "0",
+          "max": "100",
+          "step": "1"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "fictional-token-price/fictional-token-price.js": "bfa640a76b0fa40536cf7e684ec9c2f4d477a363632350c2fd22ec3c86f7ba7a",
+        "fictional-token-price/fictional-token-price.css": "db355f3122517794e4141c7579b24ff71de54170e9c8ca76da123b7e83b0beb4",
+        "fictional-token-price/types/component.d.ts": "8b8e4501f3ad0efe0236528622cad1e358c57676243c3aeba1fc800bd2341a48"
+      }
+    },
+    {
+      "slug": "book-box-packing",
+      "baseName": "ascendance-of-a-bookworm-book-box-packing",
+      "description": "Preview number of sample book boxes and books in the final box.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "boxes",
+          "element": "div"
+        },
+        {
+          "id": "last",
+          "element": "div"
+        },
+        {
+          "id": "books",
+          "element": "input",
+          "type": "number",
+          "value": "14",
+          "min": "1",
+          "max": "100"
+        },
+        {
+          "id": "capacity",
+          "element": "input",
+          "type": "number",
+          "value": "5",
+          "min": "1",
+          "max": "25"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "book-box-packing/book-box-packing.js": "614a0e668e0984ba1e936adef604b3f5f9ecf77302b5acecc6e7e55f96cb4ca5",
+        "book-box-packing/book-box-packing.css": "b35ed0a80e75277234f6820445e083c3addf4d2d8208c14403c13d880588eb2f",
+        "book-box-packing/types/component.d.ts": "8eeb7a17c21ca34a947bb1e9666ff5dde29dfd9d5a425e161621b85dd7e2fdfb"
+      }
+    },
+    {
+      "slug": "spine-labels",
+      "baseName": "ascendance-of-a-bookworm-spine-labels",
+      "description": "Generate a live book spine label using a short title and shelf identifier.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "spine",
+          "element": "div"
+        },
+        {
+          "id": "title-out",
+          "element": "strong"
+        },
+        {
+          "id": "shelf-out",
+          "element": "span"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "Garden Folio",
+          "maxlength": "28"
+        },
+        {
+          "id": "code",
+          "element": "input",
+          "value": "A-12",
+          "maxlength": "8"
+        },
+        {
+          "id": "color",
+          "element": "select",
+          "options": [
+            {
+              "value": "#263d61"
+            },
+            {
+              "value": "#92566b"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "spine-labels/spine-labels.js": "ffa5206bce233ca5061aa1f47544fa02e2a64c7038f22639bf2a624a97deffa3",
+        "spine-labels/spine-labels.css": "daacd90e87727f7fb646490dd171bb4f1a94b59005e9a0196921e36ee072b84f",
+        "spine-labels/types/component.d.ts": "c6a283557a2265254253105ce3e062ebd7cb22c9e74ca9e39aaf7fc4e77c24a2"
+      }
+    },
+    {
+      "slug": "typesetter-proof",
+      "baseName": "ascendance-of-a-bookworm-typesetter-proof",
+      "description": "Adjust line height and typography on an original sample paragraph.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "proof",
+          "element": "div"
+        },
+        {
+          "id": "size",
+          "element": "input",
+          "type": "range",
+          "value": "18",
+          "min": "16",
+          "max": "30"
+        },
+        {
+          "id": "height",
+          "element": "select",
+          "options": [
+            {
+              "value": "1.2"
+            },
+            {
+              "selected": true,
+              "value": "1.5"
+            },
+            {
+              "value": "2"
+            }
+          ]
+        },
+        {
+          "id": "face",
+          "element": "select",
+          "options": [
+            {
+              "value": "Georgia"
+            },
+            {
+              "value": "Arial"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "typesetter-proof/typesetter-proof.js": "3bdb012b3b6988b59f19d4e4eac059b759aea4c54c84ead1286f57a45785342e",
+        "typesetter-proof/typesetter-proof.css": "5057013e11d9a0e3a05e5b96d84e51246299709b8377ea41ac2893273258944e",
+        "typesetter-proof/types/component.d.ts": "f1bbd3814209b09161c6428191de29515e95f46f901419653a0000ef2b3e0e42"
+      }
+    },
+    {
+      "slug": "stained-glass-tiles",
+      "baseName": "ascendance-of-a-bookworm-stained-glass-tiles",
+      "description": "Create a symmetrical decorative stained-glass pattern by cycling colors in paired mirror tiles.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "glass",
+          "element": "div"
+        },
+        {
+          "id": "mirror",
+          "element": "input",
+          "type": "checkbox",
+          "checked": true
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "stained-glass-tiles/stained-glass-tiles.js": "b6275c2006ff6fd773e5dcd64f99899f0f0f833b1b70471f5968c2346f6d27e4",
+        "stained-glass-tiles/stained-glass-tiles.css": "a9f79564a335d7f5cbae95e25bfbe112b3b4a90e1110d76bf23478fb743f8c6a",
+        "stained-glass-tiles/types/component.d.ts": "59810fe92feb9f04352eb9ecc9fa44c909a5e3ce27903b2a30ff4a7ae9327921"
+      }
+    },
+    {
+      "slug": "genre-sorting",
+      "baseName": "ascendance-of-a-bookworm-genre-sorting",
+      "description": "Place each sample book into a genre shelf and check classifications.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "shelves",
+          "element": "div"
+        },
+        {
+          "id": "book",
+          "element": "select",
+          "options": [
+            {
+              "value": "Garden Folio"
+            },
+            {
+              "value": "Paper Tales"
+            },
+            {
+              "value": "Cloud Diary"
+            }
+          ]
+        },
+        {
+          "id": "shelf",
+          "element": "select",
+          "options": [
+            {
+              "value": "Nature"
+            },
+            {
+              "value": "Tales"
+            }
+          ]
+        },
+        {
+          "id": "place",
+          "element": "button"
+        },
+        {
+          "id": "check",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "genre-sorting/genre-sorting.js": "4021dcaa124eae3e466f770873ea5e9faf8abfc4aa7082ca1bb30fbe63c81e4e",
+        "genre-sorting/genre-sorting.css": "db355f3122517794e4141c7579b24ff71de54170e9c8ca76da123b7e83b0beb4",
+        "genre-sorting/types/component.d.ts": "a3e136483f82357838576053fa8130755253dda2399f2e31463f6df7b5d7d070"
+      }
+    },
+    {
+      "slug": "bookmark-notes",
+      "baseName": "ascendance-of-a-bookworm-bookmark-notes",
+      "description": "Attach a local reflection to a page number, edit it by saving again and export JSON.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "notes",
+          "element": "div"
+        },
+        {
+          "id": "page",
+          "element": "input",
+          "type": "number",
+          "value": "12",
+          "min": "1",
+          "max": "200"
+        },
+        {
+          "id": "note",
+          "element": "textarea",
+          "maxlength": "120",
+          "value": "A wonderful page."
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "bookmark-notes/bookmark-notes.js": "07aa51da1d55fa4b4bcd73cb6d4097392a8583a5e9cffea1f50009f4656dce2a",
+        "bookmark-notes/bookmark-notes.css": "5057013e11d9a0e3a05e5b96d84e51246299709b8377ea41ac2893273258944e",
+        "bookmark-notes/types/component.d.ts": "f92a5836729f4ded87bae0fe3a050811afd8f2c90e9c7a07c2a93adb70f05a5d"
+      }
+    },
+    {
+      "slug": "chapter-progress",
+      "baseName": "ascendance-of-a-bookworm-chapter-progress",
+      "description": "Mark completed chapter count and see verified percentage and remaining chapters.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "progress",
+          "element": "progress"
+        },
+        {
+          "id": "remaining",
+          "element": "div"
+        },
+        {
+          "id": "total",
+          "element": "input",
+          "type": "number",
+          "value": "20",
+          "min": "1",
+          "max": "100"
+        },
+        {
+          "id": "done",
+          "element": "input",
+          "type": "number",
+          "value": "5",
+          "min": "0",
+          "max": "100"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "chapter-progress/chapter-progress.js": "ef72f287b3e256b524cf48066689b4f1e4d18abed32f46e9b1205f45b2f8eabf",
+        "chapter-progress/chapter-progress.css": "c0b84055cb668f16d65c117f3e39aa65bded1dbed5a44e43b231dd76f9d8d200",
+        "chapter-progress/types/component.d.ts": "ac763f110bf94f6551c1136503c04bbc08c3f3066545503b48cc39e72b04806b"
+      }
+    },
+    {
+      "slug": "reading-overlap",
+      "baseName": "ascendance-of-a-bookworm-reading-overlap",
+      "description": "Compare two sample readers’ selected genres and show their common preferences only.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "common",
+          "element": "div"
+        },
+        {
+          "id": "choices",
+          "element": "div"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "reading-overlap/reading-overlap.js": "67ed140c8830a14d9c96ac5cbeca4aaa1cd03ce679b1c6060e1907e31ce0e187",
+        "reading-overlap/reading-overlap.css": "5057013e11d9a0e3a05e5b96d84e51246299709b8377ea41ac2893273258944e",
+        "reading-overlap/types/component.d.ts": "1ba276e5459c505fc27f5965a62b2f3101b8fda9cb769bbb35ba2e1976c2ff3f"
+      }
+    },
+    {
+      "slug": "reading-room-seats",
+      "baseName": "ascendance-of-a-bookworm-reading-room-seats",
+      "description": "Reserve sample library event seats on a simple room map with reserved positions disabled.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "seats",
+          "element": "div"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "reading-room-seats/reading-room-seats.js": "4ab5857885e70f89d90b1944df37cefffd00723e93e7ff93e7bd28d60fd83fb0",
+        "reading-room-seats/reading-room-seats.css": "dbddf0709f662e56f381f22467259fb7538866b32ff6a6f69c8b713f198cc11f",
+        "reading-room-seats/types/component.d.ts": "efcb76f2b2b22f8423e56ca9d3a89ecb25f80a8cfbba54610075718a958e4fd9"
+      }
+    }
+  ],
+  "documentationDefaultPolicy": "Host DOM contracts preserve native elements, IDs and option domains. Bookplate Design has neutral Library A sample label rather than original franchise-named HTML default. Original JS/CSS and type-only declarations stay exact. No HTML, artwork, audio or named franchise data are distributed."
+}
