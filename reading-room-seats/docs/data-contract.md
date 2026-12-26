@@ -16,6 +16,10 @@ Initial summary: **0 CHOSEN**. The source uses ephemeral local page state. Do no
 
 The executable example expects `#summary` to become `1 CHOSEN`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
 
+## Source-specific edge behavior
+
+Reserved seats 3 and 7 are native disabled controls; the click callback itself has no separate reservation guard, so do not manually invoke or enable their handlers. Selected aria-pressed state is independent of reserved disabled state and Clear resets only the selected Set. These positions are fictional, not an availability check or booking.
+
 ## State transitions and invariants
 
 12 fixed numbered buttons; indices two and six (seats 3 and 7) reserved and disabled. Selected Set tracks available indices, Clear empties selected only.
