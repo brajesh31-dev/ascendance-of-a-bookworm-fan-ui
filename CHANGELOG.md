@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 — first enhanced release candidate
+## 0.1.0 — historical release
 
 ### Added
 - 25 independent working bindery, reading, printing and archive panels.
@@ -9,4 +9,13 @@
 - Independently executable behavioral tests and package verification.
 - Root security policy, contribution/support guidance, structured issue templates, Pages verification, manual code-only release and registry workflows.
 
-The tag and GitHub Packages publication date are recorded by GitHub when the maintainer releases this candidate; this changelog alone is not a publication claim.
+The existing historical v0.1.0 release/package edition remains unchanged; this changelog does not assert current registry visibility or new publication.
+
+## v0.1.1 — deferred proposed original-code-only candidate
+
+- Retain all 25 native controls and original source artwork.
+- Hold Illustrated Imposition source-only due to named identities and a CSS art atlas.
+- Candidate scope: 24 eligible original JS/CSS runtimes plus umbrella, reviewed existing type-only declarations, original-code docs/license/metadata only; no HTML, artwork, placeholders or examples.
+- Keep historical neutral-edition tests separate from exact installed candidate provenance.
+
+No npm staging, polling or submission, nor verified new GitHub publication, is claimed.
