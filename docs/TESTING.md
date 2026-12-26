@@ -27,7 +27,7 @@ If the managed browser installer is unavailable, an already-installed Chromium e
 | Example browser | independent iframe example for each panel, three widths | 75 verified fixture cases |
 | Source package | each of 25 + umbrella, clean temporary install/cache | 26 explicit offline archive installs |
 | Historical neutral staging | prior neutral SVG/HTML archive design | v0.1.0 evidence only, not candidate |
-| Proposed consumer verification | exact installed JS/CSS and separate authorized markup fixture | pending, 24 candidates plus umbrella |
+| Proposed consumer verification | exact installed JS/CSS and separate authorized markup fixture | passed: 24 controls and umbrella |
 | Built Pages examples | explicit 205-file runtime/example artifact | 75 actual cases and 205 exact source bytes |
 
 These counts describe the implemented suite, not a claim that future runs cannot fail. Source and code-only production runtimes have zero npm dependencies. The browser development runtime is version/integrity locked and audited independently. Advisory audit and managed browser downloads require access to their official services. If an installer fails, record the failure, do not claim managed CI success based only on an already-installed local browser.
@@ -60,11 +60,13 @@ For visual feedback, activate Stained Glass Tile 1 with mirror checked; Tile 4 r
 
 ## Package archive evidence
 
-The offline gates use fresh temporary directories, explicit offline configuration, no lifecycle scripts, and validate installed files. Inspect archive names and content rather than relying on working local node_modules. The legacy source umbrella contains gallery and all 25 component entry points; proposed original-code-only umbrella contains only 24 eligible runtimes and reviewed declarations/docs/license/metadata. Legacy standalone source archives include sibling CSS/JS, artwork, metadata, example fixtures and tests. In the proposed candidate, only audited original runtime/declaration and reviewed license/docs/metadata are eligible. Historical neutral stage included SVG replacement; proposed v0.1.1 includes neither source nor replacement art, markup or examples.
+The offline gates use fresh temporary directories, explicit offline configuration, no lifecycle scripts, and validate installed files. Inspect archive names and content rather than relying on working local node_modules. The legacy source umbrella contains gallery and all 25 component entry points; verified original-code-only umbrella contains only 24 eligible runtimes and reviewed declarations/docs/license/metadata. Legacy standalone source archives include sibling CSS/JS, artwork, metadata, example fixtures and tests. In the proposed candidate, only audited original runtime/declaration and reviewed license/docs/metadata are eligible. Historical neutral stage included SVG replacement; verified v0.1.1 includes neither source nor replacement art, markup or examples.
 
 Before dispatching any publication, ensure the checked archive is the actual one being published. Compute digest bytes and compare to generated manifests. A version conflict or mismatch is not resolved by overwriting. Read [release](RELEASE.md) for exact preflight and retry boundaries.
 
 
-## Proposed narrower candidate evidence
+## Verified narrower archive evidence
 
-Illustrated Imposition contains named franchise identities and an artwork-linked CSS atlas; hold it source-only. Remaining 24 candidates plus umbrella require exact original JS/CSS path/byte validation and audited existing type-only declarations, no markup/art/examples. Use separately authorized source markup as browser fixture outside the package. Assert installed JS/CSS URLs/bytes and native output, rejecting source fallback. Historical neutral tests do not satisfy this new scope. Actual npm staging, registry polling and publication remain deferred.
+Illustrated Imposition contains named franchise identities and an artwork-linked CSS atlas; hold it source-only. Remaining 24 candidates plus umbrella require exact original JS/CSS path/byte validation and audited existing type-only declarations, no markup/art/examples. Use separately authorized source markup as browser fixture outside the package. Assert installed JS/CSS URLs/bytes and native output, rejecting source fallback. Historical neutral tests do not satisfy this new scope. Actual public npm staging, registry polling and publication remain deferred; GitHub publication is verified.
+
+Installed individual and umbrella tests passed 144 browser cases (72 per mode). [Verified distribution](STAGING-INVENTORY.md) records exact-source gates and archive evidence.
