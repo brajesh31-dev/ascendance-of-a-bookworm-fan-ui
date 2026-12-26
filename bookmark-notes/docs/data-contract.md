@@ -19,6 +19,10 @@ Initial summary: **0 NOTES**. The source uses ephemeral local page state. Do not
 
 The executable example expects `#summary` to become `1 NOTES`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
 
+## Source-specific edge behavior
+
+Blank/invalid Save writes Enter page and note, and subsequent valid saves or removals do not explicitly clear that status. Cards display page ascending, whereas the existing download serializes Map pairs in insertion order; replacing a note for an existing page does not move its Map key. Export is available even when empty (empty array). Keep personal/private notes and protected excerpts out of examples and only export deliberately authorized fictional content.
+
 ## State transitions and invariants
 
 Map keyed by integer page 1–200; note trimmed and required. Save overwrites existing page entry. DOM cards sort page ascending; export emits Map pairs in insertion order.
