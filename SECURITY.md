@@ -15,3 +15,7 @@ Describe the affected component or workflow, exact revision, browser/version, im
 The site consists of static HTML, CSS and browser JavaScript with no production npm dependencies. Tests install a pinned development browser runtime. Local UI samples are not intended for confidential records. Features that intentionally create local downloads are not uploads. Do not run untrusted modifications or use the test runner to browse arbitrary external pages.
 
 Security checks are a layer of defense, not an assurance of absence of vulnerabilities. See [threat model](docs/THREAT_MODEL.md) and [dependency maintenance](docs/DEPENDENCIES.md).
+
+## Edition-specific integrity
+
+Never overwrite historical v0.1.0 release or package versions. The deferred v0.1.1 candidate holds Illustrated Imposition source-only because of named identities and its artwork-backed CSS. Exclude markup, original/neutral art and examples; review exact original JS/CSS paths and existing declaration bytes, code-focused docs/license and metadata. Installed-package evidence requires actual loaded runtime URLs and bytes from the local installed archive, never source fallback. No npm staging, login, registry polling or submission is currently requested. Keep credentials and real reading records out of issue reports and local fixtures.
