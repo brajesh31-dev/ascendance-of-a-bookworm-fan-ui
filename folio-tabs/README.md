@@ -15,15 +15,15 @@ Install an existing historical illustrated local source archive (not the new cod
 
 ## Separate v0.1.1 distribution boundary
 
-Historical v0.1.0 source and package/release records are unchanged. The separate planned v0.1.1 preview is exact eligible original JS/CSS plus vetted existing type-only DOM declarations, package metadata and software notices. No HTML, artwork, neutral SVG replacement, examples, named fixtures or applications. Consumer supplies compatible authorized markup; declarations do not establish runtime module exports.
+Historical v0.1.0 source and package/release records are unchanged. The separate verified v0.1.1 preview is exact eligible original JS/CSS plus vetted existing type-only DOM declarations, package metadata and software notices. No HTML, artwork, neutral SVG replacement, examples, named fixtures or applications. Consumer supplies compatible authorized markup; declarations do not establish runtime module exports.
 
-After actual verified v0.1.1 GitHub Packages publication and authentication, the conditional coordinate is:
+The verified v0.1.1 GitHub Packages install command, after authentication, is:
 
 ```sh
 npm install @brajesh31-dev/ascendance-of-a-bookworm-folio-tabs@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-This is not a current registry availability claim. Public npm preparation is separate; actual npmjs.org submission is deferred.
+GitHub Packages v0.1.1 availability is verified. Public npm preparation is separate; actual npmjs.org submission is deferred.
 
 ## Component model and actual behavior
 
