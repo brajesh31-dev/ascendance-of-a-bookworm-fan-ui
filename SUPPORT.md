@@ -6,4 +6,4 @@ Do not include personal data, access tokens or protected external material. See 
 
 ## Identify the edition first
 
-Illustrated source, historical neutral HTML/art v0.1.0 and deferred JS/CSS-only v0.1.1 are distinct. The proposed candidate intentionally omits markup and visual assets; Illustrated Imposition remains source-only. Use the actual authorized source rather than guess an unverified candidate install endpoint. Report a real chapter issue using invented values, exact source revision, browser and visible result. No registry token or personal reading history belongs in a report.
+Illustrated source, historical neutral HTML/art v0.1.0 and verified JS/CSS-only v0.1.1 are distinct. The verified edition intentionally omits markup and visual assets; Illustrated Imposition remains source-only. Use the exact GitHub Packages coordinates in the installation guide or the authorized source. Report a real chapter issue using invented values, exact source revision, browser and visible result. No registry token or personal reading history belongs in a report.
