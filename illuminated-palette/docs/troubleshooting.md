@@ -4,7 +4,7 @@
 
 Expected result: `#summary` contains `2 DISTINCT INKS`. If it differs, compare the [scenario](../examples/scenario.json) and [initial-state fixture](../tests/fixtures/initial-state.json). Confirm that the expected native form event was dispatched (a programmatic value assignment alone does not fire input/change).
 
-**Illustration missing?** Check that `assets/illuminated-palette.webp` exists in the illustrated source checkout; the original artwork is in the illustrated source. The proposed v0.1.1 code-only preview intentionally omits all HTML and illustrations, including neutral replacements. Test in authorized compatible consumer markup rather than asserting source image paths in the archive.
+**Illustration missing?** Check that `assets/illuminated-palette.webp` exists in the illustrated source checkout; the original artwork is in the illustrated source. The verified v0.1.1 code-only preview intentionally omits all HTML and illustrations, including neutral replacements. Test in authorized compatible consumer markup rather than asserting source image paths in the archive.
 
 **No export?** Use Export palette and allow its explicit local file download. The file is illuminated-palette.json containing three native color values in original order, including repeats. Inspect the file locally and do not attach unrelated private data.
 
