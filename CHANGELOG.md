@@ -18,4 +18,4 @@ The existing historical v0.1.0 release/package edition remains unchanged; this c
 - Candidate scope: 24 eligible original JS/CSS runtimes plus umbrella, reviewed existing type-only declarations, original-code docs/license/metadata only; no HTML, artwork, placeholders or examples.
 - Keep historical neutral-edition tests separate from exact installed candidate provenance.
 
-No npm staging, polling or submission, nor verified new GitHub publication, is claimed.
+GitHub publication and all release assets are verified; no public npm staging, polling or submission occurred.
