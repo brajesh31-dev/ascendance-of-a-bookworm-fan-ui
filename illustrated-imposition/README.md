@@ -4,7 +4,7 @@ Arrange four original illustrated folio pages and see both sides of a folded fou
 
 Open index.html directly or serve this folder. No runtime dependencies; local only. Original generated fan-inspired illustration; this unofficial project is not endorsed by rights holders. MIT covers original software, not anime IP or third-party artwork. Fictional illustrated library only.
 
-Install an existing local archive: `npm install --offline ./brajesh31-dev-ascendance-of-a-bookworm-illustrated-imposition-0.1.0.tgz`.
+Install an existing historical illustrated local source archive (not the new code-only preview): `npm install --offline ./brajesh31-dev-ascendance-of-a-bookworm-illustrated-imposition-0.1.0.tgz`.
 
 ## Examples, tests and contracts
 
@@ -13,17 +13,17 @@ Install an existing local archive: `npm install --offline ./brajesh31-dev-ascend
 - [Data contract](docs/data-contract.md) · [troubleshooting](docs/troubleshooting.md)
 - [Behavioral browser test](tests/interaction.cjs) · [contract test](tests/contract.test.cjs)
 
-The intended code-only GitHub Packages installation command, **after publication** and [authentication](https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui/blob/main/docs/INSTALLATION.md):
+## Separate v0.1.1 distribution boundary
 
-```sh
-npm install @brajesh31-dev/ascendance-of-a-bookworm-illustrated-imposition@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-The code-only edition ships neutral decoration instead of anime fan illustrations; source and Pages retain the original fan-inspired art with the existing rights notice.
+This component is held source-only for the new v0.1.1 original-code-only preview: exact JS uses named franchise page identities and CSS hardcodes original fan-inspired sprite artwork. Existing original source and historical v0.1.0 artifacts remain unchanged; no new package installation command is supplied for this held chapter. Do not strip/reconstruct artwork or alter source data to bypass the hold.
 
 ## Component model and actual behavior
 
 Four immutable page identities and a permutation represent the booklet. A selected portrait is separate from target position. Place swaps the two entries and snapshots order, while view mode only chooses front, back or both. Front contains positions four and one; back contains two and three.
+
+### Source-specific state boundary
+
+Only accepted swaps and Reset snapshot order. A same-position Place reports already at that position without a snapshot; viewing mode and selected page identity remain independent of undo history. Existing source holds named franchise data and CSS portrait art coupling; do not strip or create replacement art to bypass that boundary.
 
 ### Worked walkthrough
 
