@@ -18,7 +18,7 @@ No benchmark score is claimed. On a local server, inspect devtools network reque
 - Ensure filters do not trigger unintended network calls or external images.
 - Check any new CSS animations with reduced-motion enabled; avoid gratuitous effects.
 
-The 26 source WebP assets remain gallery resources. Historical v0.1.0 used neutral SVG; proposed v0.1.1 excludes all art and markup. Do not delete tested source assets to satisfy a separate archive boundary.
+The 26 source WebP assets remain gallery resources. Historical v0.1.0 used neutral SVG; verified v0.1.1 excludes all art and markup. Do not delete tested source assets to satisfy a separate archive boundary.
 
 ## Maintenance implications
 
