@@ -9,3 +9,5 @@
 - [ ] Accessibility, security, attribution and license boundaries preserved
 
 Include exact test command(s) and result. Do not include secrets or exploit details. Request review for the change; do not self-approve.
+
+For package-related changes, distinguish historical v0.1.0 from proposed v0.1.1. Preserve earlier versions. Keep Illustrated Imposition source-only, and report exact original-code allowlist, source/installed-runtime verification and artifact exclusions. Do not claim or trigger new staging or publication based on a documentation update.
