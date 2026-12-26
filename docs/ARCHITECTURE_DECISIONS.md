@@ -20,9 +20,9 @@
 
 **Context:** Original fan-inspired artwork is part of the illustrated gallery but software licensing excludes that art and underlying anime property.
 
-**Decision:** Illustrations remain in the source checkout and verified Pages runtime. All source manifests are private to prevent accidental registry publication. Historical v0.1.0 stage replaced WebPs with neutral geometry and included HTML. Preserve existing archive versions. Deferred v0.1.1 excludes markup and all art, holds Illustrated Imposition, and requires separate exact allowlist and installed-runtime tests.
+**Decision:** Illustrations remain in the source checkout and verified Pages runtime. All source manifests are private to prevent accidental registry publication. Historical v0.1.0 stage replaced WebPs with neutral geometry and included HTML. Preserve existing archive versions. Verified v0.1.1 excludes markup and all art, holds Illustrated Imposition, and requires separate exact allowlist and installed-runtime tests.
 
-**Tradeoffs:** Historical neutral edition retained a different visual presentation. The proposed JS/CSS-only candidate has no markup or visual assets; compatible host-owned markup and licensed art are required. Automatic GitHub source archives remain associated with public source tags. Do not publish or change package visibility until scope, authentication and quota are verified.
+**Tradeoffs:** Historical neutral edition retained a different visual presentation. The verified JS/CSS-only edition has no markup or visual assets; compatible host-owned markup and licensed art are required. Automatic GitHub source archives remain associated with public source tags. Do not publish or change package visibility until scope, authentication and quota are verified.
 
 ## ADR-04 — verified main and independently reviewable paths
 
