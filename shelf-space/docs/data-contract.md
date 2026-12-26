@@ -23,6 +23,8 @@ The executable example expects `#remaining` to become `20 cm`. The [typed select
 
 Width constrained 10–200, used width 0–200. Remaining equals width minus used. Filled bar caps at full width; overcapacity status appears whenever used exceeds width.
 
+**Input-validation and retained-view edge:** Actual source uses numeric coercion and range comparisons only: fractional values within limits are accepted even if browser step hints differ. Blank usedwidth becomes zero, blank width becomes zero and is invalid. Out-of-range input sets INVALID and returns before changing the previous bar/remaining text. Negative remaining under valid overcapacity is deliberate, not a physical safety assessment.
+
 | Observable baseline | Expected |
 | --- | --- |
 | Initial summary | 60% OCCUPIED |
