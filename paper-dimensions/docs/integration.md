@@ -15,15 +15,15 @@ npm install --offline ./brajesh31-dev-ascendance-of-a-bookworm-paper-dimensions-
 
 ## Separate software-only v0.1.1 preview
 
-Historical v0.1.0 source and package/release records are unchanged. The separate planned v0.1.1 preview is exact eligible original JS/CSS plus vetted existing type-only DOM declarations, package metadata and software notices. No HTML, artwork, neutral SVG replacement, examples, named fixtures or applications. Consumer supplies compatible authorized markup; declarations do not establish runtime module exports.
+Historical v0.1.0 source and package/release records are unchanged. The separate verified v0.1.1 preview is exact eligible original JS/CSS plus vetted existing type-only DOM declarations, package metadata and software notices. No HTML, artwork, neutral SVG replacement, examples, named fixtures or applications. Consumer supplies compatible authorized markup; declarations do not establish runtime module exports.
 
-After actual verified v0.1.1 GitHub Packages publication and authentication, the conditional coordinate is:
+The verified v0.1.1 GitHub Packages install command, after authentication, is:
 
 ```sh
 npm install @brajesh31-dev/ascendance-of-a-bookworm-paper-dimensions@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-This is not a current registry availability claim. Public npm preparation is separate; actual npmjs.org submission is deferred.
+GitHub Packages v0.1.1 availability is verified. Public npm preparation is separate; actual npmjs.org submission is deferred.
 
 For the illustrated source, HTML, CSS and JS are siblings; preserve relative paths and assets. The separate code-only preview is not a complete illustrated document. The immediately invoked script binds the companion DOM, not an importable runtime class, custom element or custom event bus. Vetted type declarations describe the native contract only. The DOM contract for the sample is in [controls.json](../contracts/controls.json) and [component.d.ts](../types/component.d.ts).
 
