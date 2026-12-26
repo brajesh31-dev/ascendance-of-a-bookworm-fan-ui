@@ -18,6 +18,10 @@ Initial summary: **3 BOXES**. The source uses ephemeral local page state. Do not
 
 The executable example expects `#last` to become `Last box: 7 books`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
 
+## Source-specific edge behavior
+
+On invalid input, runtime changes only #summary to INVALID and returns before rebuilding #boxes or #last. Both previous box list and last-box text can remain stale together, not just the cards. Check summary before interpreting derived output; return to valid positive whole inputs to redraw. The input is not a real box capacity or safe-load instruction.
+
 ## State transitions and invariants
 
 Whole book count 1–100 and capacity 1–25. Ceil(books/capacity) boxes; each card count min(capacity, remaining). Last count is books−(boxes−1)×capacity.
