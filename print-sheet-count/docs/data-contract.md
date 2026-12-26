@@ -18,6 +18,10 @@ Initial summary: **LIVE RESULT**. The source uses ephemeral local page state. Do
 
 The executable example expects `#result` to become `70 sheets`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
 
+## Source-specific edge behavior
+
+Blank number fields coerce to zero and fall below the positive allowed bounds, therefore INVALID. Formula rounds each copy independently, not total book pages combined. The calculation is a toy count; it does not define actual duplex imposition, layout capacity, paper size or print production procedure.
+
 ## State transitions and invariants
 
 Whole pages and copies 1–300, pages per sheet 1–8. Formula ceil(pages/impose) times copies rounds each copy separately.
