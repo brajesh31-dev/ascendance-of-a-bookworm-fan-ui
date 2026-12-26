@@ -14,7 +14,7 @@ Imposition Undo requires an accepted previous order. Queue Serve requires at lea
 
 ## Can I install the artwork from a public npm registry?
 
-The illustrated source manifests are private to protect against accidental registry publishing. Offline local tarballs are tested. The optional GitHub Packages edition stages original code plus neutral SVGs and requires verified publication and authentication. No public npmjs.org publishing. See [package editions](PACKAGES.md).
+The illustrated source manifests are private to protect against accidental registry publishing. Offline local tarballs are tested. Historical v0.1.0 used neutral SVGs and HTML. Deferred v0.1.1 is original JS/CSS-only and holds Illustrated Imposition. No new package availability, login or submission is claimed. See [package editions](PACKAGES.md).
 
 ## Do tests prove every interaction is accessible and secure?
 
