@@ -2,13 +2,15 @@
 
 ![Original unofficial Ascendance of a Bookworm-inspired illuminated bindery](art/diary-cover.webp)
 
-**25 independently functional controls · 26 original fan-inspired illustrations · 78 responsive browser cases · 26 local archive installation checks**
+**25 independent native controls · 26 existing source illustrations · 78 baseline responsive browser cases · 26 baseline full-source archive checks**
+
+Test counts describe the existing suite, not a fresh run.
 
 [Explore the live gallery](https://brajesh31-dev.github.io/ascendance-of-a-bookworm-fan-ui/) · [Releases](https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui/releases) · [Packages](https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui/packages) · [Report an issue](https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui/issues/new/choose)
 
-A parchment, sapphire, dusty rose and burnished gold illuminated library inspired by Ascendance of a Bookworm: Adopted Daughter of an Archduke, featured in [Anime Corner’s Spring 2026 rankings](https://animecorner.me/spring-2026-anime-of-the-season-rankings/). The illustrations are original fan-inspired compositions, not official frames, logos or scripts. The independent, dependency-free panels focus on fictional library bindery pages, circulation desks, imaginary print counts and decorative archive exercises; no real transactions, practical hazardous processes or external actions.
+A parchment, sapphire, dusty rose and burnished gold illuminated library inspired by Ascendance of a Bookworm: Adopted Daughter of an Archduke. The illustrations are original fan-inspired compositions, not official frames, logos or scripts. The independent, dependency-free panels focus on fictional library bindery pages, circulation desks, imaginary print counts and decorative archive exercises; no real transactions, practical hazardous processes or external actions.
 
-> **Unofficial fan project.** MIT is for the original software only. Fan illustrations, character and series references are excluded; underlying IP belongs to its respective rights holders. The source and live gallery retain original fan-inspired artwork. The optional registry edition is code-only, with neutral decorative placeholders.
+> **Unofficial fan project.** MIT is for the original software only. Fan illustrations, character and series references are excluded; underlying IP belongs to its respective rights holders. The source and live gallery retain original fan-inspired artwork. Historical v0.1.0 used a neutral-geometry/HTML archive design. Proposed v0.1.1 is a separate deferred original-code-only candidate with no HTML, artwork, replacement SVG or examples. Illustrated Imposition remains source-only.
 
 ## Table of contents
 
@@ -52,52 +54,47 @@ Navigate to `http://127.0.0.1:8080/`. The standalone panels also work directly f
 
 ## Installation and packages
 
-For the illustrated local archive (not a registry publication), use:
+The illustrated source gallery retains all 25 chapters and their original fan-inspired source assets. Existing private source manifests describe this full-source layout. A local source inspection archive is not an original-code-only registry artifact.
 
-```bash
-npm pack . --offline --ignore-scripts --pack-destination .
-npm install --offline ./brajesh31-dev-ascendance-of-a-bookworm-fan-ui-0.1.0.tgz --ignore-scripts
-```
+Historical v0.1.0 release/packages used the earlier neutral geometry and HTML format. Preserve that release and all existing versions. The proposed v0.1.1 candidate is a distinct format: reviewed original JS/CSS runtime, audited existing type-only declarations, code-focused docs/license and necessary metadata; no HTML, artwork, neutral SVG or examples. Illustrated Imposition has named franchise identities and CSS artwork atlas dependence, so it remains source-only. The other 24 technical candidates plus one umbrella must pass exact rights/content review before distribution. Source gallery count stays 25.
 
-After the code-only GitHub Packages release is published, authenticate using a classic token with `read:packages` as explained in [Installation](docs/INSTALLATION.md) and use:
+No new npm staging, login, registry polling, submission or public release is claimed. A future authorized local original-code archive may be installed in a clean consumer only when an exact reviewed artifact is available:
 
-```bash
-npm install @brajesh31-dev/ascendance-of-a-bookworm-fan-ui@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
+    npm install --offline --ignore-scripts /path/to/reviewed-code-only-archive.tgz
 
-The component commands below target the GitHub registry only, not npmjs.org. They require the corresponding version to have been published. The local illustrated packages continue to work offline. See [package editions](docs/PACKAGES.md) for differences.
+This is a conditional example, not an existing artifact path or approval to prepare packages now. [Installation](docs/INSTALLATION.md), [package editions](docs/PACKAGES.md), and [release](docs/RELEASE.md) explain the separation.
 
 ## Component catalog
 
-The commands below are for the code-only registry edition **after publication**. Each panel's README also includes an offline archive command and links to its real example, contracts and tests.
+The catalog lists existing source controls. Its distribution identity column records proposed v0.1.1 candidate names, not executable registry install commands or available artifacts. Illustrated Imposition remains source-only. Chapter guides retain historical local archive/registry instructions as prior-edition context, not current submission permission.
 
-| Original preview | Component | Chapter | Interaction | GitHub Packages install |
+| Original preview | Component | Chapter | Interaction | Proposed v0.1.1 scope |
 | --- | --- | --- | --- | --- |
-| ![Illustration for Illustrated Imposition](illustrated-imposition/assets/illustrated-imposition.webp) | [Illustrated Imposition](illustrated-imposition/) | Bindery | Arrange four original illustrated folio pages and see both sides of a folded four-page booklet. Validate the page order and undo edits. | `npm install @brajesh31-dev/ascendance-of-a-bookworm-illustrated-imposition@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Signature Fold Count](signature-fold-count/assets/signature-fold-count.webp) | [Signature Fold Count](signature-fold-count/) | Bindery | Model how many four-page folded signatures are needed for a sample book and show unused pages. | `npm install @brajesh31-dev/ascendance-of-a-bookworm-signature-fold-count@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Shelf Space](shelf-space/assets/shelf-space.webp) | [Shelf Space](shelf-space/) | Bindery | Visualize remaining shelf space from size and book widths with a live shelf bar. | `npm install @brajesh31-dev/ascendance-of-a-bookworm-shelf-space@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Folio Tabs](folio-tabs/assets/folio-tabs.webp) | [Folio Tabs](folio-tabs/) | Bindery | Select and pin a folio section; clear pinned tabs independently while retaining selected page. | `npm install @brajesh31-dev/ascendance-of-a-bookworm-folio-tabs@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Paper Dimensions](paper-dimensions/assets/paper-dimensions.webp) | [Paper Dimensions](paper-dimensions/) | Bindery | Preview an abstract page shape with adjustable width and height and calculated area. | `npm install @brajesh31-dev/ascendance-of-a-bookworm-paper-dimensions@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Bookplate Design](bookplate-design/assets/bookplate-design.webp) | [Bookplate Design](bookplate-design/) | Bindery | Create an original bookplate with a label, decorative motif and border style. | `npm install @brajesh31-dev/ascendance-of-a-bookworm-bookplate-design@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Illuminated Palette](illuminated-palette/assets/illuminated-palette.webp) | [Illuminated Palette](illuminated-palette/) | Bindery | Build an original ornamental color strip with three adjustable inks and export palette values. | `npm install @brajesh31-dev/ascendance-of-a-bookworm-illuminated-palette@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Circulation Desk](circulation-desk/assets/circulation-desk.webp) | [Circulation Desk](circulation-desk/) | Reading | Check sample library books out and return them locally with a clear inventory count. | `npm install @brajesh31-dev/ascendance-of-a-bookworm-circulation-desk@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Return Date](return-date/assets/return-date.webp) | [Return Date](return-date/) | Reading | Calculate a fictional library due date from the selected checkout date and loan length. | `npm install @brajesh31-dev/ascendance-of-a-bookworm-return-date@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Reservation Queue](reservation-queue/assets/reservation-queue.webp) | [Reservation Queue](reservation-queue/) | Reading | Manage sample anonymous reservations for a fictional volume, serving first-in order. | `npm install @brajesh31-dev/ascendance-of-a-bookworm-reservation-queue@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Catalog Search](catalog-search/assets/catalog-search.webp) | [Catalog Search](catalog-search/) | Reading | Filter original fictional book titles by genre and search text. | `npm install @brajesh31-dev/ascendance-of-a-bookworm-catalog-search@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Reading Timer](reading-timer/assets/reading-timer.webp) | [Reading Timer](reading-timer/) | Reading | Start, pause and reset a local reading countdown. No sound or notification is sent. | `npm install @brajesh31-dev/ascendance-of-a-bookworm-reading-timer@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Reading Checklist](reading-checklist/assets/reading-checklist.webp) | [Reading Checklist](reading-checklist/) | Reading | Track completion of sample reading tasks with a progress indicator. | `npm install @brajesh31-dev/ascendance-of-a-bookworm-reading-checklist@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Shop Stock](shop-stock/assets/shop-stock.webp) | [Shop Stock](shop-stock/) | Printing | Calculate fictional book stock after restocking and sample sales. | `npm install @brajesh31-dev/ascendance-of-a-bookworm-shop-stock@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Print Sheet Count](print-sheet-count/assets/print-sheet-count.webp) | [Print Sheet Count](print-sheet-count/) | Printing | Estimate sample paper sheet count for an edition from page quantity and pages per sheet. | `npm install @brajesh31-dev/ascendance-of-a-bookworm-print-sheet-count@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Fictional Token Price](fictional-token-price/assets/fictional-token-price.webp) | [Fictional Token Price](fictional-token-price/) | Printing | Calculate a sample order total in fictional copper tokens with a fixed discount. | `npm install @brajesh31-dev/ascendance-of-a-bookworm-fictional-token-price@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Book Box Packing](book-box-packing/assets/book-box-packing.webp) | [Book Box Packing](book-box-packing/) | Printing | Preview number of sample book boxes and books in the final box. | `npm install @brajesh31-dev/ascendance-of-a-bookworm-book-box-packing@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Spine Labels](spine-labels/assets/spine-labels.webp) | [Spine Labels](spine-labels/) | Printing | Generate a live book spine label using a short title and shelf identifier. | `npm install @brajesh31-dev/ascendance-of-a-bookworm-spine-labels@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Typesetter Proof](typesetter-proof/assets/typesetter-proof.webp) | [Typesetter Proof](typesetter-proof/) | Printing | Adjust line height and typography on an original sample paragraph. | `npm install @brajesh31-dev/ascendance-of-a-bookworm-typesetter-proof@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Stained Glass Tiles](stained-glass-tiles/assets/stained-glass-tiles.webp) | [Stained Glass Tiles](stained-glass-tiles/) | Archive | Create a symmetrical decorative stained-glass pattern by cycling colors in paired mirror tiles. | `npm install @brajesh31-dev/ascendance-of-a-bookworm-stained-glass-tiles@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Genre Sorting](genre-sorting/assets/genre-sorting.webp) | [Genre Sorting](genre-sorting/) | Archive | Place each sample book into a genre shelf and check classifications. | `npm install @brajesh31-dev/ascendance-of-a-bookworm-genre-sorting@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Bookmark Notes](bookmark-notes/assets/bookmark-notes.webp) | [Bookmark Notes](bookmark-notes/) | Archive | Attach a local reflection to a page number, edit it by saving again and export JSON. | `npm install @brajesh31-dev/ascendance-of-a-bookworm-bookmark-notes@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Chapter Progress](chapter-progress/assets/chapter-progress.webp) | [Chapter Progress](chapter-progress/) | Archive | Mark completed chapter count and see verified percentage and remaining chapters. | `npm install @brajesh31-dev/ascendance-of-a-bookworm-chapter-progress@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Reading Overlap](reading-overlap/assets/reading-overlap.webp) | [Reading Overlap](reading-overlap/) | Archive | Compare two sample readers’ selected genres and show their common preferences only. | `npm install @brajesh31-dev/ascendance-of-a-bookworm-reading-overlap@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Reading Room Seats](reading-room-seats/assets/reading-room-seats.webp) | [Reading Room Seats](reading-room-seats/) | Archive | Reserve sample library event seats on a simple room map with reserved positions disabled. | `npm install @brajesh31-dev/ascendance-of-a-bookworm-reading-room-seats@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
+| ![Illustration for Illustrated Imposition](illustrated-imposition/assets/illustrated-imposition.webp) | [Illustrated Imposition](illustrated-imposition/) | Bindery | Arrange four original illustrated folio pages and see both sides of a folded four-page booklet. Validate the page order and undo edits. | **Source-only (held)** |
+| ![Illustration for Signature Fold Count](signature-fold-count/assets/signature-fold-count.webp) | [Signature Fold Count](signature-fold-count/) | Bindery | Model how many four-page folded signatures are needed for a sample book and show unused pages. | `@brajesh31-dev/ascendance-of-a-bookworm-signature-fold-count@0.1.1` — candidate, deferred |
+| ![Illustration for Shelf Space](shelf-space/assets/shelf-space.webp) | [Shelf Space](shelf-space/) | Bindery | Visualize remaining shelf space from size and book widths with a live shelf bar. | `@brajesh31-dev/ascendance-of-a-bookworm-shelf-space@0.1.1` — candidate, deferred |
+| ![Illustration for Folio Tabs](folio-tabs/assets/folio-tabs.webp) | [Folio Tabs](folio-tabs/) | Bindery | Select and pin a folio section; clear pinned tabs independently while retaining selected page. | `@brajesh31-dev/ascendance-of-a-bookworm-folio-tabs@0.1.1` — candidate, deferred |
+| ![Illustration for Paper Dimensions](paper-dimensions/assets/paper-dimensions.webp) | [Paper Dimensions](paper-dimensions/) | Bindery | Preview an abstract page shape with adjustable width and height and calculated area. | `@brajesh31-dev/ascendance-of-a-bookworm-paper-dimensions@0.1.1` — candidate, deferred |
+| ![Illustration for Bookplate Design](bookplate-design/assets/bookplate-design.webp) | [Bookplate Design](bookplate-design/) | Bindery | Create an original bookplate with a label, decorative motif and border style. | `@brajesh31-dev/ascendance-of-a-bookworm-bookplate-design@0.1.1` — candidate, deferred |
+| ![Illustration for Illuminated Palette](illuminated-palette/assets/illuminated-palette.webp) | [Illuminated Palette](illuminated-palette/) | Bindery | Build an original ornamental color strip with three adjustable inks and export palette values. | `@brajesh31-dev/ascendance-of-a-bookworm-illuminated-palette@0.1.1` — candidate, deferred |
+| ![Illustration for Circulation Desk](circulation-desk/assets/circulation-desk.webp) | [Circulation Desk](circulation-desk/) | Reading | Check sample library books out and return them locally with a clear inventory count. | `@brajesh31-dev/ascendance-of-a-bookworm-circulation-desk@0.1.1` — candidate, deferred |
+| ![Illustration for Return Date](return-date/assets/return-date.webp) | [Return Date](return-date/) | Reading | Calculate a fictional library due date from the selected checkout date and loan length. | `@brajesh31-dev/ascendance-of-a-bookworm-return-date@0.1.1` — candidate, deferred |
+| ![Illustration for Reservation Queue](reservation-queue/assets/reservation-queue.webp) | [Reservation Queue](reservation-queue/) | Reading | Manage sample anonymous reservations for a fictional volume, serving first-in order. | `@brajesh31-dev/ascendance-of-a-bookworm-reservation-queue@0.1.1` — candidate, deferred |
+| ![Illustration for Catalog Search](catalog-search/assets/catalog-search.webp) | [Catalog Search](catalog-search/) | Reading | Filter original fictional book titles by genre and search text. | `@brajesh31-dev/ascendance-of-a-bookworm-catalog-search@0.1.1` — candidate, deferred |
+| ![Illustration for Reading Timer](reading-timer/assets/reading-timer.webp) | [Reading Timer](reading-timer/) | Reading | Start, pause and reset a local reading countdown. No sound or notification is sent. | `@brajesh31-dev/ascendance-of-a-bookworm-reading-timer@0.1.1` — candidate, deferred |
+| ![Illustration for Reading Checklist](reading-checklist/assets/reading-checklist.webp) | [Reading Checklist](reading-checklist/) | Reading | Track completion of sample reading tasks with a progress indicator. | `@brajesh31-dev/ascendance-of-a-bookworm-reading-checklist@0.1.1` — candidate, deferred |
+| ![Illustration for Shop Stock](shop-stock/assets/shop-stock.webp) | [Shop Stock](shop-stock/) | Printing | Calculate fictional book stock after restocking and sample sales. | `@brajesh31-dev/ascendance-of-a-bookworm-shop-stock@0.1.1` — candidate, deferred |
+| ![Illustration for Print Sheet Count](print-sheet-count/assets/print-sheet-count.webp) | [Print Sheet Count](print-sheet-count/) | Printing | Estimate sample paper sheet count for an edition from page quantity and pages per sheet. | `@brajesh31-dev/ascendance-of-a-bookworm-print-sheet-count@0.1.1` — candidate, deferred |
+| ![Illustration for Fictional Token Price](fictional-token-price/assets/fictional-token-price.webp) | [Fictional Token Price](fictional-token-price/) | Printing | Calculate a sample order total in fictional copper tokens with a fixed discount. | `@brajesh31-dev/ascendance-of-a-bookworm-fictional-token-price@0.1.1` — candidate, deferred |
+| ![Illustration for Book Box Packing](book-box-packing/assets/book-box-packing.webp) | [Book Box Packing](book-box-packing/) | Printing | Preview number of sample book boxes and books in the final box. | `@brajesh31-dev/ascendance-of-a-bookworm-book-box-packing@0.1.1` — candidate, deferred |
+| ![Illustration for Spine Labels](spine-labels/assets/spine-labels.webp) | [Spine Labels](spine-labels/) | Printing | Generate a live book spine label using a short title and shelf identifier. | `@brajesh31-dev/ascendance-of-a-bookworm-spine-labels@0.1.1` — candidate, deferred |
+| ![Illustration for Typesetter Proof](typesetter-proof/assets/typesetter-proof.webp) | [Typesetter Proof](typesetter-proof/) | Printing | Adjust line height and typography on an original sample paragraph. | `@brajesh31-dev/ascendance-of-a-bookworm-typesetter-proof@0.1.1` — candidate, deferred |
+| ![Illustration for Stained Glass Tiles](stained-glass-tiles/assets/stained-glass-tiles.webp) | [Stained Glass Tiles](stained-glass-tiles/) | Archive | Create a symmetrical decorative stained-glass pattern by cycling colors in paired mirror tiles. | `@brajesh31-dev/ascendance-of-a-bookworm-stained-glass-tiles@0.1.1` — candidate, deferred |
+| ![Illustration for Genre Sorting](genre-sorting/assets/genre-sorting.webp) | [Genre Sorting](genre-sorting/) | Archive | Place each sample book into a genre shelf and check classifications. | `@brajesh31-dev/ascendance-of-a-bookworm-genre-sorting@0.1.1` — candidate, deferred |
+| ![Illustration for Bookmark Notes](bookmark-notes/assets/bookmark-notes.webp) | [Bookmark Notes](bookmark-notes/) | Archive | Attach a local reflection to a page number, edit it by saving again and export JSON. | `@brajesh31-dev/ascendance-of-a-bookworm-bookmark-notes@0.1.1` — candidate, deferred |
+| ![Illustration for Chapter Progress](chapter-progress/assets/chapter-progress.webp) | [Chapter Progress](chapter-progress/) | Archive | Mark completed chapter count and see verified percentage and remaining chapters. | `@brajesh31-dev/ascendance-of-a-bookworm-chapter-progress@0.1.1` — candidate, deferred |
+| ![Illustration for Reading Overlap](reading-overlap/assets/reading-overlap.webp) | [Reading Overlap](reading-overlap/) | Archive | Compare two sample readers’ selected genres and show their common preferences only. | `@brajesh31-dev/ascendance-of-a-bookworm-reading-overlap@0.1.1` — candidate, deferred |
+| ![Illustration for Reading Room Seats](reading-room-seats/assets/reading-room-seats.webp) | [Reading Room Seats](reading-room-seats/) | Archive | Reserve sample library event seats on a simple room map with reserved positions disabled. | `@brajesh31-dev/ascendance-of-a-bookworm-reading-room-seats@0.1.1` — candidate, deferred |
 
 ## Embedding and examples
 
@@ -129,7 +126,7 @@ The gallery's iframe loads local component pages; component source uses native D
 
 ## Accessibility and privacy
 
-Native labels and controls, keyboard-accessible interactions, visible focus treatment, reduced-motion support and responsive panels are checked at 930, 390, and 320 CSS pixels. Component-specific [accessibility review guides](illustrated-imposition/docs/accessibility.md) document the actual controls and feedback. No blanket accessibility certification is asserted.
+The source uses native labels and controls, keyboard-accessible interactions, visible focus treatment and reduced-motion support; the baseline suite defines responsive checks at 930, 390, and 320 CSS pixels. Component-specific [accessibility review guides](illustrated-imposition/docs/accessibility.md) document the actual controls and feedback. No blanket accessibility certification is asserted.
 
 No tracking, service calls, sign-in, external posting or database is required. Fictional state remains in the page; explicitly downloading an export creates a local file. Do not use the demos to store personal or sensitive information. See [privacy](docs/PRIVACY.md).
 
@@ -140,9 +137,8 @@ npm test                             # structural and component contract checks
 npm run test:docs                    # local Markdown/image links and heading anchors
 npm run test:security                # local source/manifest safeguards
 npm run test:pack                    # clean offline installation of 26 source archives
-npm ci --prefix tools/test-runtime --ignore-scripts
-tools/test-runtime/node_modules/.bin/playwright install --only-shell chromium
-export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
+# Use an already available compatible Playwright/Chromium runtime
+# Set PLAYWRIGHT_MODULE to its installed module path if required
 npm run test:browser                 # 78 actual cases at three viewport widths
 npm run test:examples                # executable fixture-driven embedding checks
 ```
@@ -154,7 +150,7 @@ npm run test:examples                # executable fixture-driven embedding check
 - [Changelog](CHANGELOG.md) · [release process](docs/RELEASE.md) · [package editions](docs/PACKAGES.md)
 - [Security policy](SECURITY.md) · [threat model](docs/THREAT_MODEL.md) · [dependency update policy](docs/DEPENDENCIES.md)
 
-Pages publishes only after integrity and browser checks. A manually dispatched release workflow builds code-only, checksummed archives; a separate manual GitHub Packages workflow publishes only staged registry packages after checks. Nothing is published automatically to the public npm registry.
+Pages publishes only after integrity and browser checks. The baseline neutral-geometry/HTML stage and manual workflows belong to historical v0.1.0, not evidence for v0.1.1. The strict original-code candidate requires separately reviewed exact allowlists and installed-runtime verification. Actual npm staging and submissions remain deferred; no new candidate GitHub publication is verified.
 
 ## Contribute and license
 
@@ -201,13 +197,35 @@ Stained Glass Tiles models twelve positions in three rows with a mirrored column
 
 A developer starts from the manifest, not from guessed selectors. Each component has a native-control contract, output contract, typed selector declarations, design tokens, initial and expected fixtures, independent browser scenario and a static check that verifies file paths and selector definitions. The embedding example loads a clean same-origin iframe and a fixture JSON file; value assignments dispatch native input and change events, while click actions use actual controls. Inspect the exact target output after the example executes. Reload resets the example page. If a component uses persistent API calls in your own derivative, you need to design your own authentication, privacy and data handling, rather than assuming this local demo already provides those.
 
-The source verification gate tests 25 static contracts, the runtime gate exercises 78 component/gallery browser cases at 930, 390 and 320 CSS pixels, and the fixture gate independently checks 75 embedding examples. A reduced-motion viewport is included. These checks complement manual keyboard, contrast and assistive-technology review; they do not certify accessibility. The offline packaging gate installs all 26 illustrated archives and all 26 neutral code-only archives without lifecycle scripts, verifying listed files and archive integrity.
+The source verification gate tests 25 static contracts, the runtime gate exercises 78 component/gallery browser cases at 930, 390 and 320 CSS pixels, and the fixture gate independently checks 75 embedding examples. A reduced-motion viewport is included. These checks complement manual keyboard, contrast and assistive-technology review; they do not certify accessibility. Historical full-source and neutral-edition packaging gates each installed 26 archives offline with lifecycle scripts disabled. They do not verify the proposed narrower candidate.
 
 ### Distribution and maintenance discipline
 
-The public illustrated repository and its gallery are fan projects. The original software license does not extend to anime property or fan art. The code-only release stage substitutes original neutral vector decoration and removes source-private registry restriction only in the temporary staged manifests. It retains software, local executable examples and documentation. Registry and release workflows are manually dispatched and build checksummed archives; they do not deploy to npmjs.org. Authenticate only to the specified GitHub Packages host and never paste a token in documentation, code or bug reports.
+The public illustrated source and gallery remain unofficial fan projects. Historical v0.1.0 used neutral decoration, executable examples and HTML; preserve those earlier versions. Proposed v0.1.1 instead omits HTML, art, neutral substitutes and examples, and holds Illustrated Imposition. The legacy stage/publisher scripts belong to the historical edition, not authorization for a new registry operation. Future offline preparation, installed runtime verification, release and package state must each be evidenced separately. Actual npm staging and submission remain deferred.
 
 Maintain one main branch and change one genuine file per commit. A documentation correction is its own meaningful change; do not create empty or duplicate padding commits. Keep the production dependency count zero where possible. Playwright is isolated as a locked development dependency, not required by a gallery visitor. Security checks and advisories are evidence at the time checked, not a promise of perpetual security. Report vulnerabilities privately, with a minimal local reproduction and no personal data. Preserve original code, artwork and their rights notices unless a specific tested improvement requires alteration.
+
+## Original-code consumer boundary
+
+The current standalone scripts are native document IIFEs. Existing type files describe actual selectors, scenario and fixture structure, not exported runtime factories or CustomEvent APIs. Every host document must supply compatible native markup with unique expected IDs. Keep independent instances isolated, and distinguish visible DOM state from host-owned persistent data. The proposed JS/CSS-only archive does not ship a runnable illustrated document.
+
+Illustrated Imposition remains source-only because its selected page identities refer to the franchise and its CSS portrait atlas depends on existing artwork. This does not remove the original four-page permutation/undo model from the source gallery. The other technical candidates require exact allowlist and source byte reviews independently.
+
+```mermaid
+flowchart LR
+  A[Searchable gallery] --> B[Local chapter iframe]
+  A --> C[Standalone chapter]
+  B --> D[Native input handlers]
+  C --> D
+  D --> E[Local model and validation]
+  E --> F[DOM or geometric display]
+  E --> G[Authored local download]
+  H[Source WebP artwork] --> B
+  H --> I[Imposition portrait atlas]
+  I --> F
+```
+
+For future authorized original-code archive tests, serve the exact installed CSS/JS through installed paths and supply separately authorized compatible fixture markup/art. Verify response bytes, paths, actual native action/state and existing type declaration integrity; reject source runtime fallback. Source gallery browser results, historical neutral archive results and proposed installed artifact evidence are different. The proposed umbrella must contain only the eligible 24 control runtime paths, not the held imposition or gallery markup/assets. Archive verification variants do not authorize registry login or submission.
 
 ## Documentation directory
 
@@ -232,3 +250,7 @@ Maintain one main branch and change one genuine file per commit. A documentation
 - [Tutorial Archive](docs/TUTORIAL_ARCHIVE.md)
 - [Tutorial Bindery](docs/TUTORIAL_BINDERY.md)
 - [Tutorial Reading](docs/TUTORIAL_READING.md)
+
+## Original-code archive preparation
+
+All 24 eligible original runtime pairs and their existing type-only declarations passed the exact source audit, while Illustrated Imposition remains source-only because its runtime references fan artwork and character data. Three destination variants, 75 archives including umbrella packages, passed offline installation with 432 exact installed original JS/CSS/type byte matches and 651 export resolutions. The [audit roster](tools/source-audit.json), [package documentation](docs/PACKAGES.md) and [release procedure](docs/RELEASE.md) describe the boundary between historical v0.1.0 and the proposed separate v0.1.1. All 25 illustrated chapters remain in the full source and gallery. No public npm submission has taken place.
