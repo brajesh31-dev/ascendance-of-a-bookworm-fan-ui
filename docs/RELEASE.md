@@ -1,12 +1,12 @@
 # Release preservation and candidate verification
 
-Historical v0.1.0 release and package versions use the earlier neutral-geometry/HTML archive design. Preserve these versions, tag and assets. The proposed v0.1.1 original-code-only artifact is a separate candidate; its GitHub publication is not verified and actual npm staging/submission remains deferred.
+Historical v0.1.0 release and package versions use the earlier neutral-geometry/HTML archive design. Preserve these versions, tag and assets. The verified v0.1.1 original-code-only artifact is a separate verified GitHub preview; actual public npm staging/submission remains deferred.
 
-## Proposed scope
+## Verified scope
 
 - Keep the complete 25-control illustrated source gallery and all source art unchanged.
 - Hold Illustrated Imposition because its named franchise folio identities and CSS portrait atlas are rights-sensitive/art-dependent.
-- The remaining 24 technical candidates plus one umbrella require exact review and installed verification.
+- The remaining 24 controls plus one umbrella passed exact review and installed verification.
 - Include only audited original JS/CSS, existing type-only declaration files, approved code-focused docs/license and necessary metadata. No HTML, source art, neutral SVG, gallery or examples.
 - Do not invoke the historical neutral stage/publisher for the new candidate. Offline preparation variants are local artifacts, not registry publication.
 
@@ -34,3 +34,7 @@ See [packages](PACKAGES.md), [installation](INSTALLATION.md), [testing](TESTING.
 ## Exact-source GitHub original-code preview workflow
 
 The revised archive workflow prepares and verifies 75 independent archives (25 for each of three authorized scopes), and exercises installed original-code packages using existing native DOM fixture markup without decorative art. The signed-in maintainer can manually dispatch the GitHub-only release workflow with the exact verified main commit after successful source, archive and gallery gates and CodeQL review. Every v0.1.1 component and umbrella preview receives a distinct name, tag, tarball, evidence JSON and SHA-256 checksum. The historical v0.1.0 release remains unchanged. Public npm submissions are deferred.
+
+## Verified publication
+
+The [distribution inventory](STAGING-INVENTORY.md) records the independently verified new public versions, releases and attachment integrity. Public npm submissions remain deferred.
