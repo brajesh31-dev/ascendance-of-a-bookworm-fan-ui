@@ -4,7 +4,7 @@ The root gallery builds cards from its chapter catalog, filters by category/sear
 
 The independent component manifest points to DOM contracts, design tokens, example and browser test. The root catalog indexes them. Per-component fixture/contract checks catch mismatched IDs, package names, paths and expected state. The browser runner loads each scenario and checks actual control transitions. Examples load a local fixture, interact with native controls and compare output text; they are not replacements for the deeper scenario tests.
 
-Development-only dependencies are version and integrity locked under tools/test-runtime. Pages assembly copies runtime HTML, CSS, JS, art and executable examples. Release staging is separate and substitutes neutral decoration before packing code-only archives.
+Development-only dependencies are version and integrity locked under tools/test-runtime. Pages assembly copies runtime HTML, CSS, JS, art and executable examples. Historical v0.1.0 stage substituted neutral art and HTML. Proposed v0.1.1 original-code-only candidate excludes artwork, markup and examples, and holds Illustrated Imposition.
 
 See [testing](TESTING.md) and [package editions](PACKAGES.md).
 
@@ -29,7 +29,7 @@ For validation, some controls reject a proposed edit (empty or duplicate reserva
 
 Each component manifest maps entry, style, script, art, typed selector definitions, controls, test, example and scenario. Those are local developer interfaces, not service APIs. Component build and stage tooling consume the same inventory. Static contract tests cross-check declared files, IDs, token definitions and fixture expectations. Real browser tests then exercise actual event handlers and computed state; both layers are necessary.
 
-The Pages build copies a deliberate runtime-and-example subset. Tooling, test fixtures, package manifests and policy documents stay in the repository unless required by the executable example. A code-only registry stage is separate and changes art references to neutral SVG; the illustrated source is never silently mutated. See [decision records](ARCHITECTURE_DECISIONS.md), [performance](PERFORMANCE.md) and [package editions](PACKAGES.md).
+The Pages build copies a deliberate runtime-and-example subset. Tooling, test fixtures, package manifests and policy documents stay in the repository unless required by the executable example. Historical v0.1.0 stage changed art references to neutral SVG. Deferred v0.1.1 excludes markup and art, with Illustrated Imposition held source-only. Illustrated source remains unchanged. See [decision records](ARCHITECTURE_DECISIONS.md), [performance](PERFORMANCE.md) and [package editions](PACKAGES.md).
 
 ## Worked lifecycle: illustrated page imposition
 
@@ -49,4 +49,9 @@ Gallery creates a same-origin iframe, panels use relative asset paths. Programma
 
 The umbrella package contains the original gallery and 25 component folders. Each standalone package includes its own source and developer aid allowlist. The locked Playwright toolchain is only used for development and CI, not by the runtime page. The package verifier unpacks and installs each archive in a separate temporary npm cache/install directory to catch omitted paths.
 
-The code-only staging process starts from a separate output directory, copies allowlisted source files, transforms artwork references, substitutes original neutral SVG graphics, adds registry-only metadata and checks content before pack. It never mutates the illustrated source manifests. Runtime tests use the staged root to catch bad rewritten paths; package publish checks integrity again. Those are independent layers of evidence, not one generic success flag.
+Historical neutral v0.1.0 stage built a different archive layout. Proposed v0.1.1 contains only approved original JS/CSS, existing audited type-only declarations, code-focused docs/license/metadata; no HTML, art, examples or held Imposition runtime. Installed native consumer tests need exact JS/CSS path and byte provenance with companion authorized fixture markup. No staging or submission is requested now.
+
+
+## Native document and candidate boundary
+
+Existing type declarations describe selectors/fixtures, not exported runtime APIs. Illustrated Imposition couples portrait offsets to source CSS artwork and named identities; it remains source-only. The 24 remaining candidates require compatible host markup and unique native IDs rather than an installed complete document. Consumer tests must use installed runtime evidence and separately authorized markup/art, not source fallback.
