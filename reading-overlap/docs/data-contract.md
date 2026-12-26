@@ -17,6 +17,10 @@ Initial summary: **1 SHARED GENRES**. The source uses ephemeral local page state
 
 The executable example expects `#summary` to become `2 SHARED GENRES`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
 
+## Source-specific edge behavior
+
+The two sets are independent and stable in local memory; only the common-list DOM is rebuilt each toggle. Choice button identity remains, and aria-pressed changes for the clicked button. No custom model event is dispatched, no actual reader identity or matching service; intersection uses the fixed genre order.
+
 ## State transitions and invariants
 
 Two Sets of genre indices; initial Nature,Tales and Tales,Poetry. Toggling updates set and aria-pressed; common array is intersection in genre order.
