@@ -18,6 +18,10 @@ Initial summary: **LIVE RESULT**. The source uses ephemeral local page state. Do
 
 The executable example expects `#result` to become `44 tokens`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
 
+## Source-specific edge behavior
+
+A blank discount field coalesces to numeric zero under unary plus and is valid; a blank unit or quantity becomes zero outside their positive bounds and is invalid. The discount is a fixed token amount, not a percentage. No cash price, payment or transaction occurs.
+
 ## State transitions and invariants
 
 Whole unit 1–100, count 1–40, fixed discount 0–100. Result max(0,unit×quantity−discount). Invalid values clear result; valid overdiscount floors to zero.
