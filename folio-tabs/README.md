@@ -4,7 +4,7 @@ Select and pin a folio section; clear pinned tabs independently while retaining 
 
 Open index.html directly or serve this folder. No runtime dependencies; local only. Original generated fan-inspired illustration; this unofficial project is not endorsed by rights holders. MIT covers original software, not anime IP or third-party artwork. Fictional illustrated library only.
 
-Install an existing local archive: `npm install --offline ./brajesh31-dev-ascendance-of-a-bookworm-folio-tabs-0.1.0.tgz`.
+Install an existing historical illustrated local source archive (not the new code-only preview): `npm install --offline ./brajesh31-dev-ascendance-of-a-bookworm-folio-tabs-0.1.0.tgz`.
 
 ## Examples, tests and contracts
 
@@ -13,17 +13,25 @@ Install an existing local archive: `npm install --offline ./brajesh31-dev-ascend
 - [Data contract](docs/data-contract.md) · [troubleshooting](docs/troubleshooting.md)
 - [Behavioral browser test](tests/interaction.cjs) · [contract test](tests/contract.test.cjs)
 
-The intended code-only GitHub Packages installation command, **after publication** and [authentication](https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui/blob/main/docs/INSTALLATION.md):
+## Separate v0.1.1 distribution boundary
+
+Historical v0.1.0 source and package/release records are unchanged. The separate planned v0.1.1 preview is exact eligible original JS/CSS plus vetted existing type-only DOM declarations, package metadata and software notices. No HTML, artwork, neutral SVG replacement, examples, named fixtures or applications. Consumer supplies compatible authorized markup; declarations do not establish runtime module exports.
+
+After actual verified v0.1.1 GitHub Packages publication and authentication, the conditional coordinate is:
 
 ```sh
-npm install @brajesh31-dev/ascendance-of-a-bookworm-folio-tabs@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+npm install @brajesh31-dev/ascendance-of-a-bookworm-folio-tabs@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-The code-only edition ships neutral decoration instead of anime fan illustrations; source and Pages retain the original fan-inspired art with the existing rights notice.
+This is not a current registry availability claim. Public npm preparation is separate; actual npmjs.org submission is deferred.
 
 ## Component model and actual behavior
 
 Four fixed sections Preface, Library, Gardens, Glossary. Selected index determines displayed folio; pin Set stores unique indices in insertion order. Clear empties pins but retains selection.
+
+### Source-specific state boundary
+
+The pin set has insertion order and unique existing section indices. Clicking Pin repeatedly is accepted without duplicating cards, and Clear pins does not change selected section. Rebuilt selection buttons restore focus on tab activation only; the controls are native pressed buttons, not ARIA tablist/panel roles.
 
 ### Worked walkthrough
 
